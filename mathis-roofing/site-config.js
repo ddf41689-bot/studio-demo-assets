@@ -5,136 +5,150 @@ window.SITE_CONFIG = {
   meta: {
     title: "Mathis Roofing and Construction | 35+ Years Serving Dallas-Fort Worth",
     description:
-      "Over 35 years protecting Dallas-Fort Worth homes with architectural roofing, storm restoration, and full exterior construction."
+      "Over 35 years protecting Dallas-Fort Worth homes with residential roofing, storm damage restoration, and exterior construction."
   },
   brand: {
     name: "Mathis Roofing and Construction",
     shortMark: "MATHIS",
     mobileMarkTop: "MAT",
     mobileMarkBottom: "HIS",
-    estYear: "EST. 1989",
+    estYear: "35+ YRS IN DFW",
     seriesTag: "ROOFING & EXTERIOR CONSTRUCTION",
-    regionTag: "DALLAS · HIGHLAND PARK · PLANO",
-    licenseNumber: "35+ YRS FAMILY OWNED · DFW",
+    regionTag: "DALLAS · NORTH TEXAS · METROPLEX",
+    licenseNumber: "FAMILY OWNED · 35+ YEARS",
     accentColor: "#E85D22"
   },
   contact: {
     email: "sales@mathisroofing.com",
-    phone: "(214) 555-0182",
-    address: "Dallas-Fort Worth Metroplex Service Center",
-    cityLine: "Dallas, TX · Residential Roofing & Construction",
+    phone: "(972) 415-8693",
+    address: "Dallas-Fort Worth & North Texas Service Area",
+    cityLine: "Dallas, TX · Call (972) 415-8693",
     ctaLabel: "Book Free Roof Inspection",
-    secondaryCtaLabel: "Explore Completed Work"
+    secondaryCtaLabel: "Explore Roofing Services"
   },
   hero: {
     leadCopy:
-      "Over 35 years protecting Dallas-Fort Worth homes with architectural roofing, storm restoration, and full exterior construction.",
-    noteTag: "STANDING-SEAM METAL · CLASS-4 IMPACT SHINGLES · FULL EXTERIORS",
+      "Over 35 years protecting Dallas-Fort Worth homes with dependable roof replacements, storm restoration, and honest exterior construction.",
+    noteTag: "RESIDENTIAL ROOF REPLACEMENT · STORM & HAIL RESTORATION · EXTERIOR REPAIRS",
     image: "./assets/hero-architecture.jpg",
-    imageAlt: "Modern Dallas residence with precision architectural roof planes and clean exterior lines"
+    imageAlt: "Residential roof and exterior construction in Dallas, Texas"
   },
   stats: [
-    { value: "35+", label: "Years in DFW", detail: "Family-owned Dallas roofing & construction" },
-    { value: "Class 4", label: "Hail-Rated Systems", detail: "Engineered for North Texas storm seasons" },
-    { value: "100%", label: "Written Estimates", detail: "Photo-documented inspections, zero pressure" },
-    { value: "10 Yr", label: "Workmanship Warranty", detail: "Plus full manufacturer material backing" }
+    { value: "35+", label: "Years in North Texas", detail: "Established local family roofing & construction" },
+    { value: "DFW", label: "Local Crew & Office", detail: "Here before and after every North Texas storm" },
+    { value: "Photo", label: "Honest Inspections", detail: "Clear written estimates with zero high-pressure sales" },
+    { value: "Full", label: "Roof & Exterior Scope", detail: "Shingles, metal, flashing, decking & repairs" }
   ],
   splitShowcase: {
-    eyebrow: "STRUCTURAL ROOF & EXTERIOR UPGRADE",
-    heading: "From storm-worn framing to a weather-tight architectural envelope.",
+    eyebrow: "STRUCTURAL ROOF & ENVELOPE UPGRADE",
+    heading: "From bare structural framing to a weather-tight Texas home.",
     subcopy:
-      "Drag the divider across the residence to compare bare structural framing against completed roofing, soffits, glazing, and exterior finishes.",
-    leftLabel: "RAW DECKING",
-    leftSpec: "01 / STRUCTURAL FRAMING, DECKING REPAIR & ICE/WATER SHIELD",
+      "Drag the divider to compare open structural framing and decking prep against a finished, sealed exterior envelope.",
+    leftLabel: "FRAMING & DECK",
+    leftSpec: "01 / DECKING INSPECTION, FRAMING REPAIR & UNDERLAYMENT",
     leftImage: "./assets/split-raw-structure.jpg",
     rightLabel: "COMPLETED",
-    rightSpec: "02 / WEATHER-TIGHT ROOF ENVELOPE, CEDAR SOFFITS & FINISHES",
+    rightSpec: "02 / WEATHER-TIGHT ROOFING, FLASHING & EXTERIOR FINISH",
     rightImage: "./assets/split-finished-living.jpg"
   },
   projects: [
     {
-      id: "lakewood-roof-exterior",
-      tag: "ARCHITECTURAL ROOF REPLACEMENT",
-      title: "Lakewood Standing-Seam & Cedar Soffit Upgrade",
-      location: "Dallas, TX",
-      metrics: "4,200 SQFT ROOF · 4 DAYS · CLASS-4 RATED",
+      id: "residential-roof-replacement",
+      tag: "CORE SERVICE · ROOFING",
+      title: "Full Residential Roof Replacement (Shingle & Metal)",
+      location: "Dallas-Fort Worth, TX",
+      metrics: "CLASS-4 IMPACT SHINGLES · STANDING SEAM · RIDGE VENTING",
       summary:
-        "Complete tear-off, synthetic underlayment, matte-black standing-seam metal roofing, and custom western red cedar soffits built to withstand North Texas hail.",
+        "Complete tear-off, rotted decking replacement, synthetic underlayment, precision valley flashing, and impact-resistant roofing built for Texas heat and hail.",
       image: "./assets/hero-architecture.jpg",
       specs: [
-        "Roofing: 24-gauge concealed-fastener matte charcoal standing-seam panels",
-        "Protection: High-temp ice & water barrier across all valleys, eaves & penetrations",
-        "Ventilation: Continuous ridge vent system reducing attic summer heat load",
-        "Cleanup: Full magnetic nail sweep & property protection completed daily"
+        "Materials: Architectural & Class-4 impact-resistant shingles or standing-seam metal",
+        "Protection: Ice & water shield at valleys, eaves, chimneys & roof penetrations",
+        "Ventilation: Balanced ridge and soffit airflow to cut summer attic heat",
+        "Cleanup: Full landscape tarping & thorough magnetic nail sweep after install"
       ]
     },
     {
-      id: "highland-park-restoration",
-      tag: "STORM RESTORATION & INTERIOR REPAIR",
-      title: "Highland Park Hail Restoration & Ceiling Rebuild",
-      location: "Highland Park, TX",
-      metrics: "FULL ENVELOPE · INSURANCE COORDINATED · 6 DAYS",
+      id: "hail-storm-restoration",
+      tag: "CORE SERVICE · STORM REPAIR",
+      title: "North Texas Hail & Wind Storm Restoration",
+      location: "Dallas & East Texas",
+      metrics: "PHOTO DOCUMENTATION · LEAK MITIGATION · FLASHING",
       summary:
-        "Rapid leak mitigation, Class-4 impact-resistant architectural shingles, copper flashing fabrication, and seamless interior drywall and trim restoration.",
+        "Straightforward storm inspections with clear roof photos, rapid leak tarping when needed, and full roof, gutter, and interior water-damage repair.",
       image: "./assets/split-finished-living.jpg",
       specs: [
-        "Shingles: UL 2218 Class-4 impact-resistant designer shingles (insurance discount eligible)",
-        "Flashing: Custom hand-soldered chimney & valley metal flashing",
-        "Gutters: 6-inch seamless aluminum box gutters with heavy-duty hangers",
-        "Documentation: Photo report prepared cleanly for smooth claim approval"
+        "Inspection: Honest roof-level assessment—we tell you if a repair beats replacement",
+        "Documentation: Clear photo breakdown to keep insurance coordination smooth",
+        "Flashing & Gutters: Custom chimney, wall, and valley flashing + seamless gutters",
+        "Direct Line: Reach our Dallas desk at (972) 415-8693 or (903) 883-7633"
       ]
     },
     {
-      id: "preston-hollow-addition",
-      tag: "EXTERIOR & STRUCTURAL CONSTRUCTION",
-      title: "Preston Hollow Covered Patio & Roof Tie-In",
-      location: "North Dallas, TX",
-      metrics: "STRUCTURAL TIE-IN · 650 SQFT · 5 WEEKS",
+      id: "exterior-construction",
+      tag: "CORE SERVICE · CONSTRUCTION",
+      title: "Roof Tie-Ins, Soffits, Fascia & Exterior Construction",
+      location: "Greater Dallas, TX",
+      metrics: "DECKING · SOFFIT & FASCIA · EXTERIOR REPAIRS",
       summary:
-        "Engineered roof extension tying seamlessly into the existing roofline, paired with tongue-and-groove wood ceilings and exterior stone masonry.",
+        "Beyond shingles—our construction crews handle fascia and soffit rebuilds, patio roof tie-ins, structural decking repairs, and exterior trim.",
       image: "./assets/project-kitchen-bath.jpg",
       specs: [
-        "Framing: Engineered steel-and-timber ridge beam matched to original roof pitch",
-        "Ceiling: Stained tongue-and-groove cedar with recessed outdoor lighting",
-        "Drainage: Integrated perimeter flashing and concealed downspout routing",
-        "Inspection: Passed all City of Dallas structural and final code sign-offs"
+        "Woodwork: Damaged fascia, rafters, and soffits replaced before roofing goes on",
+        "Waterproofing: Sealed roof-to-wall intersections that stop recurring leaks",
+        "Scheduling: Fast turnaround with clear arrival windows and clean yards",
+        "Accountability: 35+ years standing behind our name across North Texas"
       ]
     }
   ],
   process: [
     {
       step: "01 / INSPECTION",
-      title: "Honest Photo Roof Inspection",
-      body: "We climb the roof, photograph decking, flashing, and storm wear, and show you clear findings—never high-pressure door-knocker tactics."
+      title: "Free Photo Roof Inspection",
+      body: "We inspect shingles, flashing, valleys, and decking up close and show you clear photos—never door-knocker pressure."
     },
     {
-      step: "02 / PROPOSAL",
-      title: "Fixed Written Scope & Material Options",
-      body: "Side-by-side Class-4 shingle and standing-seam options with transparent pricing and optional insurance documentation support."
+      step: "02 / ESTIMATE",
+      title: "Clear Written Scope & Options",
+      body: "Straightforward written estimate covering tear-off, underlayment, flashing, ventilation, and material warranties."
     },
     {
-      step: "03 / INSTALLATION",
-      title: "Veteran DFW Crew Execution",
-      body: "Landscaping tarped before tear-off, decking inspected sheet by sheet, and precision flashing installed by long-tenured crews."
+      step: "03 / INSTALL",
+      title: "Protected Yard & Veteran Crew",
+      body: "Shrubs and patios tarped before tear-off, decking checked sheet by sheet, and precision flashing installed right."
     },
     {
-      step: "04 / WARRANTY",
-      title: "Magnetic Sweep & 10-Year Backing",
-      body: "Final supervisor walkaround, thorough yard nail sweep, and documented 10-year workmanship warranty from a 35-year Dallas name."
+      step: "04 / SWEEP",
+      title: "Final Walkaround & Magnetic Sweep",
+      body: "Thorough magnetic nail sweep of driveways and lawns plus final supervisor walkthrough before sign-off."
     }
   ],
   endorsements: [
     {
+      noQuotes: true,
       quote:
-        "After the spring hailstorm, Mathis gave us a straight answer, documented every damaged ridge, and finished our entire roof in two clean days.",
-      author: "Robert & Diane T.",
-      context: "Homeowners · Lakewood, Dallas"
+        "Your real Dallas homeowner reviews and before/after roof photos drop directly into this section before launch—zero fabricated quotes.",
+      author: "Verified Dallas Homeowner Reviews",
+      context: "Synced directly from your live Google & BBB profiles at handover"
     },
     {
+      noQuotes: true,
       quote:
-        "Having a 35-year local Dallas roofer instead of a storm-chaser made all the difference. Zero leaks through three heavy storms since.",
-      author: "Greg K.",
-      context: "Homeowner · Preston Hollow"
+        "Over 35 years serving Dallas-Fort Worth families—call (972) 415-8693 (Dallas) or (903) 883-7633 for a straight answer on your roof.",
+      author: "Mathis Family Roofing Standard",
+      context: "Dallas, TX · sales@mathisroofing.com"
     }
-  ]
+  ],
+  form: {
+    title: "Schedule a Free Photo Roof Inspection",
+    subtitle: "No pressure, no storm-chaser tactics—just an honest written assessment from a 35-year Dallas roofer.",
+    scopes: [
+      "Free Storm / Hail Roof Inspection",
+      "Full Residential Roof Replacement",
+      "Active Roof Leak Repair",
+      "Soffit, Fascia & Exterior Construction"
+    ],
+    suburbPlaceholder: "e.g. Lakewood / Dallas 75214",
+    notesPlaceholder: "Roof age, recent storm/hail damage, or leak location..."
+  }
 };

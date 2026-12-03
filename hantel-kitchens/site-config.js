@@ -3,138 +3,152 @@
  */
 window.SITE_CONFIG = {
   meta: {
-    title: "Hantel Kitchens & Baths | Family-Crafted Nashville Remodeling",
+    title: "Hantel Kitchens & Baths | Family-Owned Nashville Remodeling",
     description:
-      "Craftsman-led kitchen and bathroom renovations for Nashville homeowners—custom cabinetry, natural stonework, and clean job sites."
+      "Family-owned kitchen and bathroom remodeling for Nashville homeowners—custom cabinetry, quality tilework, and clean, respectful job sites."
   },
   brand: {
     name: "Hantel Kitchens & Baths",
     shortMark: "HANTEL",
     mobileMarkTop: "HAN",
     mobileMarkBottom: "TEL",
-    estYear: "FAMILY OWNED",
-    seriesTag: "KITCHEN & BATH REMODELING",
-    regionTag: "NASHVILLE · EAST NASHVILLE · FRANKLIN",
-    licenseNumber: "LICENSED & INSURED · TN",
+    estYear: "NASHVILLE, TN",
+    seriesTag: "FAMILY KITCHEN & BATH REMODELING",
+    regionTag: "NASHVILLE · GREATER DAVIDSON COUNTY",
+    licenseNumber: "FAMILY OWNED & INSURED",
     accentColor: "#E85D22"
   },
   contact: {
     email: "hantelkitchens@yahoo.com",
-    phone: "(615) 555-0147",
-    address: "Nashville Family Remodeling Studio",
-    cityLine: "Nashville, TN · Kitchens & Baths",
+    phone: "(615) 292-3070",
+    address: "Nashville Family Remodeling Team",
+    cityLine: "Nashville, TN · Call (615) 292-3070",
     ctaLabel: "Request Free Estimate",
-    secondaryCtaLabel: "See Completed Rooms"
+    secondaryCtaLabel: "Explore Our Services"
   },
   hero: {
     leadCopy:
-      "Craftsman-led kitchen and bathroom renovations for Nashville homeowners—custom cabinetry, natural stonework, and clean job sites.",
-    noteTag: "CUSTOM KITCHENS · WALK-IN SHOWERS · VANITY & TILE CRAFTSMANSHIP",
+      "Craftsman-led kitchen and bathroom remodeling for Nashville homeowners—custom cabinetry, natural stonework, and clean, respectful job sites.",
+    noteTag: "CUSTOM KITCHENS · WALK-IN SHOWERS · VANITIES & TILE CRAFTSMANSHIP",
     image: "./assets/project-kitchen-bath.jpg",
-    imageAlt: "Custom remodeled kitchen with natural stone island and warm wood cabinetry in Nashville"
+    imageAlt: "Custom remodeled kitchen with natural stone island and warm wood cabinetry"
   },
   stats: [
-    { value: "Family", label: "Craftsman-Run", detail: "Personal care on every cabinet & tile joint" },
-    { value: "100%", label: "Transparent Pricing", detail: "Clear written scope before work starts" },
-    { value: "Clean", label: "Lived-In Protection", detail: "Daily floor & dust containment for your home" },
-    { value: "5 Yr", label: "Craftsmanship Backing", detail: "Standing behind every install in Nashville" }
+    { value: "Family", label: "Craftsman-Run", detail: "Hands-on care on every cabinet & tile joint" },
+    { value: "Clear", label: "Written Estimates", detail: "Straightforward scope agreed before demo day" },
+    { value: "Clean", label: "Lived-In Care", detail: "Daily floor runners & dust protection in your home" },
+    { value: "Local", label: "Nashville Team", detail: "Call (615) 292-3070 directly—no call centers" }
   ],
   splitShowcase: {
     eyebrow: "BEFORE & AFTER CRAFTSMANSHIP",
-    heading: "Turning cramped, dated rooms into timeless everyday spaces.",
+    heading: "Turning dated kitchens and baths into warm, durable everyday rooms.",
     subcopy:
-      "Slide the divider to compare bare remodel framing against finished custom cabinetry, precision stonework, and warm architectural lighting.",
+      "Slide the divider to compare bare remodel framing against finished custom cabinetry, natural stone counters, and warm lighting.",
     leftLabel: "DEMO & ROUGH-IN",
     leftSpec: "01 / FRAMING, PLUMBING RELOCATION & LEVEL SUBFLOOR",
     leftImage: "./assets/split-raw-structure.jpg",
     rightLabel: "FINISHED",
-    rightSpec: "02 / CUSTOM CABINETRY, NATURAL STONE & WARM LIGHTING",
+    rightSpec: "02 / CUSTOM CABINETRY, NATURAL STONE & CLEAN TRIM",
     rightImage: "./assets/split-finished-living.jpg"
   },
   projects: [
     {
-      id: "east-nashville-kitchen",
-      tag: "FULL KITCHEN RENOVATION",
-      title: "East Nashville Warm Walnut & Quartzite Kitchen",
+      id: "custom-kitchen-remodels",
+      tag: "CORE SERVICE · KITCHENS",
+      title: "Full Kitchen Renovations & Custom Cabinetry",
       location: "Nashville, TN",
-      metrics: "$98K REMODEL · 360 SQFT · 7 WEEKS",
+      metrics: "LAYOUT UPGRADES · CABINETRY · STONE COUNTERS",
       summary:
-        "Transformed a closed-off 1950s galley into an airy gathering kitchen with custom full-overlay cabinetry, honed stone counters, and integrated under-cabinet lighting.",
+        "Reworking cramped layouts into open, functional gathering kitchens with solid-wood cabinetry, natural stone islands, and upgraded lighting.",
       image: "./assets/project-kitchen-bath.jpg",
       specs: [
-        "Cabinetry: Solid wood dovetail drawers with soft-close concealed hardware",
-        "Countertops: Honed quartzite island + seamless full-height stone backsplash",
-        "Plumbing & Electrical: Upgraded 200A circuit support + dedicated island prep sink",
-        "Schedule: Completed in 7 weeks with daily end-of-day site cleanup"
+        "Cabinetry: Quality solid-wood boxes, dovetail drawers & soft-close hardware",
+        "Surfaces: Quartzite, granite, or quartz countertops & full-height tile",
+        "Systems: Licensed electrical, under-cabinet lighting & plumbing relocation",
+        "Cleanliness: Floor protection and end-of-day site cleanup every evening"
       ]
     },
     {
-      id: "sylvan-park-bath",
-      tag: "PRIMARY BATH REMODEL",
-      title: "Sylvan Park Walk-In Shower & Double Vanity",
-      location: "Sylvan Park, TN",
-      metrics: "$54K REMODEL · 185 SQFT · 5 WEEKS",
+      id: "primary-guest-baths",
+      tag: "CORE SERVICE · BATHROOMS",
+      title: "Walk-In Showers, Tilework & Custom Double Vanities",
+      location: "Greater Nashville, TN",
+      metrics: "WATERPROOFING · FRAMELESS GLASS · HEATED FLOORS",
       summary:
-        "Replaced an oversized dated garden tub with a spacious frameless glass walk-in shower, custom double vanity, and heated porcelain tile flooring.",
+        "Replacing dated tubs and tired vanities with waterproofed walk-in tile showers, custom wood vanities, and properly vented lighting.",
       image: "./assets/split-finished-living.jpg",
       specs: [
-        "Shower: Waterproofed curbless tile pan with recessed shampoo niche & bench",
-        "Glass: 3/8-inch ultra-clear frameless tempered enclosure",
-        "Vanity: Custom stained white oak double vanity with mitered stone top",
-        "Ventilation: Whisper-quiet humidity-sensing exhaust & warm vanity sconces"
+        "Shower Pans: Properly sloped, fully waterproofed pans & recessed niches",
+        "Glass: Custom-measured frameless tempered shower enclosures",
+        "Vanities: Custom-fitted cabinetry with stone tops & updated plumbing",
+        "Finish: Crisp mitered tile edges, consistent grout lines & trim carpentry"
       ]
     },
     {
-      id: "franklin-kitchen-refresh",
-      tag: "KITCHEN & LIVING TIE-IN",
-      title: "Franklin Entertainer's Kitchen & Hearth",
-      location: "Franklin, TN",
-      metrics: "$132K REMODEL · 520 SQFT · 8 WEEKS",
+      id: "open-concept-tie-in",
+      tag: "CORE SERVICE · INTERIORS",
+      title: "Kitchen-to-Living Openings & Finish Carpentry",
+      location: "Nashville, TN",
+      metrics: "WALL REMOVAL · HARDWOOD MATCHING · TRIM",
       summary:
-        "Opened the kitchen directly to the living room with a structural beam, custom range hood, and cohesive wide-plank hardwood flooring.",
+        "Seamlessly tying your remodeled kitchen into adjacent dining and living spaces with matching flooring, cased openings, and custom built-ins.",
       image: "./assets/hero-architecture.jpg",
       specs: [
-        "Hood: Custom plaster-and-oak architectural vent hood with quiet remote blower",
-        "Island: 10-foot seating island with built-in microwave drawer & storage",
-        "Trim: Upgraded baseboards, cased openings, and matching interior doors",
-        "Communication: Direct daily updates from the Hantel family team"
+        "Structural: Safe partition removal with properly sized header beams",
+        "Flooring: New hardwood or seamless lacing into existing oak floors",
+        "Millwork: Custom range hoods, pantry shelving & matching baseboards",
+        "Direct Line: Call (615) 292-3070 to schedule an in-home walkthrough"
       ]
     }
   ],
   process: [
     {
       step: "01 / VISIT",
-      title: "Friendly In-Home Consultation",
-      body: "We measure your kitchen or bath, listen to how your family uses the room, and deliver a straightforward written estimate."
+      title: "In-Home Walkthrough & Measure",
+      body: "We visit your Nashville home, listen to how your family uses the space, and deliver a clear written estimate."
     },
     {
-      step: "02 / DESIGN",
-      title: "Material & Layout Finalization",
-      body: "Hands-on guidance choosing durable cabinets, stone, tile, and fixtures—ordered upfront so there are no mid-project delays."
+      step: "02 / SELECTIONS",
+      title: "Material & Layout Sign-Off",
+      body: "Practical guidance choosing durable cabinets, stone, tile, and fixtures—ordered upfront to keep your job moving."
     },
     {
-      step: "03 / BUILD",
+      step: "03 / REMODEL",
       title: "Respectful, Clean Installation",
-      body: "Floor runners, dust barriers, and meticulous framing, tile, and finish carpentry from a crew you trust inside your home."
+      body: "Floor runners, dust barriers, and careful framing, tile, and finish carpentry from a family crew you can trust."
     },
     {
-      step: "04 / ENJOY",
-      title: "Final Walkthrough & Peace of Mind",
-      body: "Every drawer, door, and grout line inspected together before final sign-off, backed by our 5-year workmanship guarantee."
+      step: "04 / WALKTHROUGH",
+      title: "Final Detail Inspection",
+      body: "Every drawer, door, fixture, and grout line checked together before final sign-off."
     }
   ],
   endorsements: [
     {
+      noQuotes: true,
       quote:
-        "You can tell right away this is a family business that takes pride in their work. They treated our home like their own and our new kitchen is stunning.",
-      author: "Sarah & Tom W.",
-      context: "Homeowners · East Nashville"
+        "Your real Nashville homeowner reviews and Houzz/Google ratings plug straight into this section before launch—zero fabricated quotes.",
+      author: "Verified Nashville Client Reviews",
+      context: "Synced directly from your live Google & Houzz profiles at handover"
     },
     {
+      noQuotes: true,
       quote:
-        "From helping us pick tile to keeping the house spotless every evening, Hantel made our primary bath remodel stress-free.",
-      author: "Karen B.",
-      context: "Homeowner · Sylvan Park"
+        "Family-owned craftsmanship, honest written pricing, and spotless end-of-day job sites across Greater Nashville.",
+      author: "The Hantel Family Standard",
+      context: "Nashville, TN · Call (615) 292-3070"
     }
-  ]
+  ],
+  form: {
+    title: "Request a Free In-Home Remodel Estimate",
+    subtitle: "Tell us which room you are planning to update and our family team will reach out directly.",
+    scopes: [
+      "Full Kitchen Remodel",
+      "Primary Bath & Walk-In Shower",
+      "Guest Bath & Custom Vanity",
+      "Kitchen-to-Living Open Concept Remodel"
+    ],
+    suburbPlaceholder: "e.g. East Nashville 37206 / Sylvan Park",
+    notesPlaceholder: "Kitchen or bath goals, preferred timeline, or questions..."
+  }
 };

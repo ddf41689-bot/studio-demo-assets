@@ -3,9 +3,9 @@
  */
 window.SITE_CONFIG = {
   meta: {
-    title: "The Hamlin Group | Luxury Interior & Kitchen Remodeling in Atlanta",
+    title: "The Hamlin Group | Luxury Home & Kitchen Renovations in Atlanta, GA",
     description:
-      "Architectural interior renovations, custom kitchens, and whole-home transformations across Metro Atlanta on disciplined timelines."
+      "Architectural interior renovations, custom kitchens, and whole-home remodeling across Metro Atlanta on disciplined schedules."
   },
   brand: {
     name: "The Hamlin Group",
@@ -13,128 +13,142 @@ window.SITE_CONFIG = {
     mobileMarkTop: "HAM",
     mobileMarkBottom: "LIN",
     estYear: "ATLANTA, GA",
-    seriesTag: "LUXURY INTERIORS & REMODELING",
+    seriesTag: "LUXURY HOME RENOVATIONS",
     regionTag: "ATLANTA · BUCKHEAD · DECATUR",
     licenseNumber: "LICENSED GEORGIA GC",
     accentColor: "#E85D22"
   },
   contact: {
     email: "info@hamlingroup.com",
-    phone: "(404) 555-0168",
+    phone: "(770) 674-1556",
     address: "Metro Atlanta Design-Build Office",
-    cityLine: "Atlanta, GA · Architectural Remodeling",
+    cityLine: "Atlanta, GA · Call (770) 674-1556",
     ctaLabel: "Schedule Consultation",
-    secondaryCtaLabel: "View Featured Work"
+    secondaryCtaLabel: "Explore Our Services"
   },
   hero: {
     leadCopy:
-      "Architectural interior renovations, custom kitchens, and whole-home transformations across Metro Atlanta on disciplined timelines.",
-    noteTag: "WHOLE-HOME RENOVATIONS · ARCHITECTURAL KITCHENS · CUSTOM INTERIORS",
+      "Architectural interior renovations, custom kitchens, and whole-home transformations across Metro Atlanta on disciplined schedules.",
+    noteTag: "WHOLE-HOME RENOVATIONS · ARCHITECTURAL KITCHENS · DESIGN-BUILD",
     image: "./assets/split-finished-living.jpg",
-    imageAlt: "Luxury remodeled Atlanta living space with oak ceiling, natural stone hearth, and panoramic glazing"
+    imageAlt: "Luxury remodeled Atlanta living space with oak ceiling, natural stone hearth, and wide glazing"
   },
   stats: [
-    { value: "100%", label: "Fixed-Scope Clarity", detail: "Detailed pre-construction budgeting & scheduling" },
-    { value: "Single", label: "Point of Accountability", detail: "Dedicated project director from demo to handover" },
-    { value: "GA GC", label: "Licensed & Insured", detail: "Full City of Atlanta & Fulton County permitting" },
-    { value: "5 Yr", label: "Workmanship Warranty", detail: "Documented post-handover service support" }
+    { value: "Fixed", label: "Pre-Build Clarity", detail: "Detailed line-item budgeting before demolition" },
+    { value: "Single", label: "Point of Contact", detail: "Dedicated project management from demo to handover" },
+    { value: "GA GC", label: "Licensed & Insured", detail: "Full Metro Atlanta permitting & trade coordination" },
+    { value: "Direct", label: "Atlanta Office", detail: "Call (770) 674-1556 for project consultations" }
   ],
   splitShowcase: {
-    eyebrow: "ARCHITECTURAL INTERIOR TRANSFORMATION",
-    heading: "From stripped structural framing to a refined Atlanta residence.",
+    eyebrow: "STRUCTURAL INTERIOR TRANSFORMATION",
+    heading: "From bare structural framing to a refined Atlanta residence.",
     subcopy:
-      "Drag the divider across the interior to compare raw structural steel and framing against completed millwork, honed stone, and custom lighting.",
+      "Drag the divider to compare stripped structural steel and framing against finished custom millwork, natural stone, and architectural lighting.",
     leftLabel: "UNBUILT",
     leftSpec: "01 / STRUCTURAL RECONFIGURATION & CONCEALED STEEL",
     leftImage: "./assets/split-raw-structure.jpg",
     rightLabel: "BUILT",
-    rightSpec: "02 / OAK CEILINGS, NATURAL STONE & ARCHITECTURAL GLAZING",
+    rightSpec: "02 / OAK CEILINGS, NATURAL STONE & CUSTOM MILLWORK",
     rightImage: "./assets/split-finished-living.jpg"
   },
   projects: [
     {
-      id: "buckhead-whole-home",
-      tag: "WHOLE-HOME INTERIOR RENOVATION",
-      title: "Buckhead Architectural Living & Kitchen Suite",
-      location: "Atlanta, GA",
-      metrics: "$420K RENOVATION · 2,800 SQFT · 16 WEEKS",
+      id: "whole-home-renovations",
+      tag: "CORE SERVICE · WHOLE-HOME",
+      title: "Architectural Whole-Home Interior Renovations",
+      location: "Metro Atlanta, GA",
+      metrics: "STRUCTURAL RECONFIGURATION · MILLWORK · LIGHTING",
       summary:
-        "Complete interior reconfiguration opening formal compartmentalized rooms into a light-filled living pavilion with custom steel glazing and monolithic stone millwork.",
+        "Opening compartmentalized floor plans into cohesive, light-filled living spaces with flush structural steel, wide-plank oak, and custom architectural trim.",
       image: "./assets/split-finished-living.jpg",
       specs: [
-        "Structure: Removed 3 load-bearing partitions with concealed flush steel beams",
-        "Millwork: Custom rift-cut white oak cabinetry & hidden bar alcove",
-        "Glazing: Expanded rear window wall overlooking private wooded terrace",
-        "Delivery: Completed on schedule with weekly digital milestone reports"
+        "Structure: Load-bearing partition removals with concealed flush steel beams",
+        "Millwork: Custom rift-cut white oak cabinetry, paneling & built-ins",
+        "Glazing: Expanded rear window walls connecting interiors to outdoor terraces",
+        "Delivery: Scheduled weekly progress updates & clean job-site discipline"
       ]
     },
     {
-      id: "virginia-highland-kitchen",
-      tag: "ARCHITECTURAL KITCHEN & BATH",
-      title: "Virginia-Highland Fluted Stone Kitchen",
-      location: "Virginia-Highland, GA",
-      metrics: "$165K REMODEL · 510 SQFT · 9 WEEKS",
+      id: "custom-kitchens-baths",
+      tag: "CORE SERVICE · KITCHENS & BATHS",
+      title: "Bespoke Kitchens, Sculleries & Primary Bath Suites",
+      location: "Atlanta & Buckhead, GA",
+      metrics: "NATURAL STONE · PANEL-READY APPLIANCES · WET ROOMS",
       summary:
-        "Bespoke kitchen and adjacent powder room remodel pairing smoked walnut cabinetry, bookmatched silver travertine slabs, and integrated bronze hardware.",
+        "High-craft kitchens and spa-grade primary bathrooms combining natural stone slabs, custom cabinetry, and seamless architectural lighting.",
       image: "./assets/project-kitchen-bath.jpg",
       specs: [
-        "Stonework: Bookmatched honed travertine island & integrated wet bar",
-        "Appliances: Panel-ready built-in refrigeration and induction range suite",
-        "Lighting: Dimmable architectural trimless downlights & warm cove strips",
-        "Permitting: Full City of Atlanta trade permits & inspections handled in-house"
+        "Stonework: Bookmatched natural stone islands, counters & slab backsplashes",
+        "Appliances: Integrated panel-ready refrigeration & chef-grade cooking suites",
+        "Lighting: Layered architectural downlights & warm linear cove accents",
+        "Permitting: Full City of Atlanta & local county trade permits handled in-house"
       ]
     },
     {
-      id: "decatur-modern-addition",
-      tag: "REAR ADDITION & RENOVATION",
-      title: "Decatur Indoor-Outdoor Pavilion Addition",
-      location: "Decatur, GA",
-      metrics: "$340K ADDITION · 950 SQFT · 14 WEEKS",
+      id: "additions-outdoor-living",
+      tag: "CORE SERVICE · ADDITIONS",
+      title: "Seamless Rear Additions & Indoor-Outdoor Pavilions",
+      location: "Atlanta & Decatur, GA",
+      metrics: "PRIMARY SUITES · KITCHEN EXTENSIONS · TERRACES",
       summary:
-        "Seamless contemporary rear addition uniting a new primary suite, chef's kitchen extension, and cantilevered covered terrace.",
+        "Structurally integrated additions that match existing rooflines and proportions while adding modern living space and covered outdoor terraces.",
       image: "./assets/hero-architecture.jpg",
       specs: [
-        "Foundation: Engineered pier-and-beam tie-in matched to existing residence",
-        "Envelope: High-efficiency thermal glazing & cedar-lined deep overhangs",
-        "Interior: Continuous wide-plank oak flooring & custom fireplace surround",
-        "Handover: Snag-free final walkthrough with full warranty binder"
+        "Engineering: Foundation & roofline tie-ins matched cleanly to existing architecture",
+        "Envelope: High-efficiency glazing, insulation & durable exterior siding",
+        "Coordination: Seamless collaboration with your architect or interior designer",
+        "Direct Line: Call (770) 674-1556 or email info@hamlingroup.com"
       ]
     }
   ],
   process: [
     {
       step: "01 / DISCOVERY",
-      title: "Site Walkthrough & Pre-Construction Budget",
-      body: "In-home consultation across Metro Atlanta to evaluate structural options and deliver a transparent line-item scope within 10 business days."
+      title: "In-Home Walkthrough & Pre-Build Budget",
+      body: "On-site consultation across Metro Atlanta to evaluate structural options and prepare a clear line-item scope."
     },
     {
       step: "02 / PERMITTING",
-      title: "Engineering, Selections & City Permits",
-      body: "Seamless coordination with your architect or interior designer, full material procurement, and municipal permit management."
+      title: "Drawings, Selections & City Permits",
+      body: "Coordinating directly with your architect or designer, locking in lead times, and managing municipal permits."
     },
     {
       step: "03 / EXECUTION",
       title: "Disciplined Site Management",
-      body: "Protected work zones, vetted Atlanta master trades, and weekly schedule and photo updates from start to finish."
+      body: "Protected work zones, vetted Atlanta master trades, and consistent schedule and photo updates throughout the build."
     },
     {
       step: "04 / HANDOVER",
-      title: "White-Glove Walkthrough & 5-Year Backing",
-      body: "Comprehensive quality sign-off, complete finish care documentation, and documented 5-year workmanship warranty."
+      title: "Detailed Final Walkthrough",
+      body: "Thorough quality inspection, finish care documentation, and post-handover workmanship support."
     }
   ],
   endorsements: [
     {
+      noQuotes: true,
       quote:
-        "The Hamlin Group brought true architectural discipline to our Buckhead renovation. Every beam, reveal, and cabinet line landed exactly as drawn.",
-      author: "Jonathan & Claire P.",
-      context: "Homeowners · Buckhead, Atlanta"
+        "Your real Atlanta homeowner reviews and completed project photography drop straight into this section before launch—zero fabricated quotes.",
+      author: "Verified Atlanta Client Reviews",
+      context: "Synced directly from your live Google & Houzz profiles at handover"
     },
     {
+      noQuotes: true,
       quote:
-        "Rare to find an Atlanta remodeler who communicates this clearly on budget and schedule while executing at a luxury-magazine finish level.",
-      author: "Rachel D.",
-      context: "Interior Designer · Midtown Atlanta"
+        "Pre-construction budget clarity, licensed Georgia GC accountability, and architectural-grade execution across Metro Atlanta.",
+      author: "The Hamlin Group Standard",
+      context: "Atlanta, GA · Call (770) 674-1556"
     }
-  ]
+  ],
+  form: {
+    title: "Schedule an Atlanta Remodeling Consultation",
+    subtitle: "Share your neighborhood and scope for a direct pre-construction conversation.",
+    scopes: [
+      "Whole-Home Interior Renovation",
+      "Luxury Kitchen & Scullery Remodel",
+      "Primary Bath Suite Renovation",
+      "Rear Addition & Outdoor Pavilion"
+    ],
+    suburbPlaceholder: "e.g. Buckhead 30305 / Decatur 30030",
+    notesPlaceholder: "Project scope, architect/designer status, or target start window..."
+  }
 };

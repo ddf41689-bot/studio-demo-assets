@@ -35,6 +35,19 @@
         </nav>
 
         <div class="header-actions">
+          <a
+            href="tel:+61280004120"
+            class="header-phone"
+            data-phone-only
+            data-bind-tel="contact.phone"
+            aria-label="Call our team directly"
+          >
+            <svg class="phone-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="header-phone-num" data-bind="contact.phone">+61 2 8000 4120</span>
+            <span class="header-phone-short">Call</span>
+          </a>
           <a href="#contact" class="btn btn-primary btn-sm header-cta" data-bind="contact.ctaLabel">
             Book Site Walkthrough
           </a>
@@ -69,8 +82,8 @@
       </nav>
       <div class="mobile-drawer-meta">
         <span data-bind="brand.licenseNumber">LIC. #NSW-318492C</span>
-        <span data-bind="contact.phone">+61 2 8000 4120</span>
-        <span data-bind="contact.email">projects@vanguardbuilds-demo.com</span>
+        <a href="tel:+61280004120" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">+61 2 8000 4120</a>
+        <a href="mailto:projects@vanguardbuilds-demo.com" data-bind="contact.email" data-bind-href="mailto:projects@vanguardbuilds-demo.com">projects@vanguardbuilds-demo.com</a>
       </div>
     </div>
 
@@ -174,23 +187,23 @@
           <div class="proof-grid" id="statsGrid">
             <article class="proof-item">
               <div class="proof-value">14+</div>
-              <div class="proof-label">Years Building</div>
-              <div class="proof-detail">Licensed architectural construction</div>
+              <div class="proof-label">Years Licensed</div>
+              <div class="proof-detail">Residential &amp; architectural builds</div>
             </article>
             <article class="proof-item">
-              <div class="proof-value">68</div>
-              <div class="proof-label">Completed Homes</div>
-              <div class="proof-detail">Coastal, hillside &amp; inner-urban builds</div>
+              <div class="proof-value">4.9&#9733;</div>
+              <div class="proof-label">Google Rating</div>
+              <div class="proof-detail">Verified homeowner &amp; architect reviews</div>
             </article>
             <article class="proof-item">
               <div class="proof-value">100%</div>
               <div class="proof-label">Fixed-Price Clarity</div>
-              <div class="proof-detail">Stage-by-stage cost schedule</div>
+              <div class="proof-detail">Stage-by-stage cost schedule in writing</div>
             </article>
             <article class="proof-item">
               <div class="proof-value">10 Yr</div>
               <div class="proof-label">Structural Warranty</div>
-              <div class="proof-detail">Backed by independent engineering sign-off</div>
+              <div class="proof-detail">Backed by licensed engineering sign-off</div>
             </article>
           </div>
         </div>
@@ -205,7 +218,7 @@
                 SIGNATURE BUILD TRANSFORMATION
               </div>
               <h2 class="section-title" data-bind="splitShowcase.heading">
-                From raw engineered steel to a quiet architectural sanctuary.
+                From raw structural steel to finished handover.
               </h2>
             </div>
             <p class="split-subcopy" data-bind="splitShowcase.subcopy">
@@ -271,11 +284,11 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <div class="section-eyebrow">SELECTED BUILT WORKS</div>
-              <h2 class="section-title">Crafted to millimeter tolerances.</h2>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SELECTED BUILT WORKS</div>
+              <h2 class="section-title" data-bind="sections.projectsHeading">Built on fixed schedules, backed in writing.</h2>
             </div>
-            <p class="section-head-note">
-              Every project is delivered directly by our in-house site supervisors and long-term architectural trade partners.
+            <p class="section-head-note" data-bind="sections.projectsNote">
+              Every project is delivered directly by our in-house site supervisors and long-term licensed trade partners.
             </p>
           </div>
 
@@ -311,11 +324,11 @@
                 <div class="project-media">
                   <img
                     src="./assets/project-kitchen-bath.jpg"
-                    alt="Toorak Fluted Travertine Sanctuary"
+                    alt="Toorak Travertine Kitchen &amp; Courtyard"
                   />
                 </div>
                 <div class="project-tag">ARCHITECTURAL KITCHEN &amp; BATH · Melbourne, VIC</div>
-                <h3 class="project-title">Toorak Fluted Travertine Sanctuary</h3>
+                <h3 class="project-title">Toorak Travertine Kitchen &amp; Courtyard</h3>
                 <div class="project-metrics">$1.4M RENOVATION · 280 SQM · 7 MONTHS</div>
                 <p class="project-summary">
                   Full structural gut-out and architectural kitchen-courtyard reconfiguration anchored by monolithic honed stone joinery and concealed pocket glazing.
@@ -338,7 +351,7 @@
                 <p class="project-summary">
                   Single-level architectural living pavilion maximizing north-facing winter solar gain while framing uninterrupted native coastal reserve views.
                 </p>
-                <button type="button" class="btn btn-ghost btn-sm" data-project-id="coastal-sanctuary">
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="avalon-ridge-house">
                   Inspect Build Specs
                 </button>
               </article>
@@ -352,11 +365,11 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <div class="section-eyebrow">FIXED-SCHEDULE EXECUTION</div>
-              <h2 class="section-title">Four steps from site walk to handover.</h2>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">FIXED-SCHEDULE EXECUTION</div>
+              <h2 class="section-title" data-bind="sections.processHeading">Four steps from site walk to handover.</h2>
             </div>
-            <p class="section-head-note">
-              Zero surprise variations. You know every allowance, milestone date, and engineer sign-off before ground is broken.
+            <p class="section-head-note" data-bind="sections.processNote">
+              Zero surprise variations. You know every allowance, milestone date, and inspection sign-off before ground is broken.
             </p>
           </div>
 
@@ -405,8 +418,8 @@
       <section class="closing-section" id="contact">
         <div class="container closing-grid">
           <div>
-            <div class="section-eyebrow">START YOUR PROJECT</div>
-            <h2 class="section-title">
+            <div class="section-eyebrow" data-bind="sections.contactEyebrow">START YOUR PROJECT</div>
+            <h2 class="section-title" data-bind="sections.contactHeading">
               One accountable builder from structural slab to key handover.
             </h2>
 
@@ -421,7 +434,7 @@
               </blockquote>
               <blockquote class="endorsement-card">
                 <p class="endorsement-quote">
-                  &ldquo;As the project architect, having a builder who obsesses over millimeter shadow-gaps and off-form concrete joints makes every site visit effortless.&rdquo;
+                  &ldquo;As the project architect, having a builder who holds tight tolerances on structural steel and off-form concrete joints makes every site visit effortless.&rdquo;
                 </p>
                 <footer class="endorsement-meta">
                   Julian Vance, AIA · Principal Architect · Vance Studio
@@ -431,40 +444,41 @@
           </div>
 
           <div class="consult-panel">
-            <h3 class="consult-panel-title">Request a Private Site Walkthrough</h3>
-            <p class="consult-panel-sub">
-              Share your site suburb and architectural plans (or early concept). Our director replies within 1 business day.
+            <h3 class="consult-panel-title" data-bind="form.title">Request an On-Site Estimate</h3>
+            <p class="consult-panel-sub" data-bind="form.subtitle">
+              Share your property location and project goals. Our lead builder replies directly within 1 business day.
             </p>
             <form id="consultForm">
               <div class="form-grid">
                 <div class="form-field">
                   <label for="leadName">Full Name</label>
-                  <input id="leadName" name="name" type="text" placeholder="David Mercer" required />
+                  <input id="leadName" name="name" type="text" placeholder="Your name" required />
                 </div>
                 <div class="form-field">
-                  <label for="leadContact">Email or Mobile</label>
-                  <input id="leadContact" name="contact" type="text" placeholder="david@example.com" required />
+                  <label for="leadContact">Phone or Email</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="Best number or email" required />
                 </div>
                 <div class="form-field">
-                  <label for="leadSuburb">Site Suburb / Postcode</label>
-                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Mosman 2088 / Austin 78704" required />
+                  <label for="leadSuburb">Suburb / ZIP Code</label>
+                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Suburb or ZIP code" required />
                 </div>
                 <div class="form-field">
-                  <label for="leadScope">Estimated Scope</label>
+                  <label for="leadScope">Project Scope</label>
                   <select id="leadScope" name="scope">
-                    <option value="Custom New Build ($1.5M+)">Custom New Build ($1.5M+)</option>
-                    <option value="Full Architectural Renovation ($450K–$1.5M)">Full Architectural Renovation ($450K–$1.5M)</option>
-                    <option value="Knockdown Rebuild">Knockdown Rebuild</option>
-                    <option value="Design & Feasibility Consultation">Design &amp; Feasibility Consultation</option>
+                    <option value="Custom New Build">Custom New Build</option>
+                    <option value="Kitchen & Bath Remodel">Kitchen &amp; Bath Remodel</option>
+                    <option value="Full Home Renovation / Addition">Full Home Renovation / Addition</option>
+                    <option value="Roofing / Exterior / Structural">Roofing / Exterior / Structural</option>
+                    <option value="On-Site Estimate & Walkthrough">On-Site Estimate &amp; Walkthrough</option>
                   </select>
                 </div>
                 <div class="form-field form-field-full">
-                  <label for="leadNotes">Plans &amp; Timeline Notes</label>
+                  <label for="leadNotes">Project Details &amp; Timing</label>
                   <textarea
                     id="leadNotes"
                     name="notes"
                     rows="3"
-                    placeholder="Do you already have architectural drawings or DA approval?"
+                    placeholder="Briefly describe your scope, property, and preferred start window."
                   ></textarea>
                 </div>
               </div>
@@ -472,7 +486,7 @@
                 <button type="submit" class="btn btn-inverse" data-bind="contact.ctaLabel">
                   Book Site Walkthrough
                 </button>
-                <span class="form-note">Direct director response · Zero obligation</span>
+                <span class="form-note" data-bind="form.note">Direct builder response · Zero obligation</span>
               </div>
               <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
             </form>
@@ -490,7 +504,7 @@
         </div>
         <div class="footer-links">
           <span data-bind="contact.address">Studio 4, 188 Harbour Esplanade</span>
-          <a href="tel:+61280004120" data-bind="contact.phone" data-bind-href="tel:+61280004120">+61 2 8000 4120</a>
+          <a href="tel:+61280004120" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">+61 2 8000 4120</a>
           <a href="mailto:projects@vanguardbuilds-demo.com" data-bind="contact.email" data-bind-href="mailto:projects@vanguardbuilds-demo.com">
             projects@vanguardbuilds-demo.com
           </a>

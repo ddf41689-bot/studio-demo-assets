@@ -50,14 +50,53 @@
     });
 
     if (cfg.contact) {
+      const rawPhone = typeof cfg.contact.phone === "string" ? cfg.contact.phone.trim() : "";
+      const cleanTel = rawPhone.replace(/[^+\d]/g, "");
+
+      document.querySelectorAll("[data-phone-only]").forEach((el) => {
+        if (!cleanTel) {
+          el.hidden = true;
+          el.style.display = "none";
+        } else {
+          el.hidden = false;
+          el.style.display = "";
+        }
+      });
+
+      document.querySelectorAll("[data-bind-tel]").forEach((el) => {
+        if (cleanTel) {
+          el.setAttribute("href", `tel:${cleanTel}`);
+          el.setAttribute("aria-label", `Call ${rawPhone}`);
+        }
+      });
+
       document.querySelectorAll("[data-bind-href]").forEach((el) => {
         const key = el.getAttribute("data-bind");
         if (key === "contact.email" && cfg.contact.email) {
           el.setAttribute("href", `mailto:${cfg.contact.email}`);
-        } else if (key === "contact.phone" && cfg.contact.phone) {
-          el.setAttribute("href", `tel:${cfg.contact.phone.replace(/[^+\d]/g, "")}`);
+        } else if (key === "contact.phone" && cleanTel) {
+          el.setAttribute("href", `tel:${cleanTel}`);
         }
       });
+    }
+
+    if (cfg.form) {
+      if (Array.isArray(cfg.form.scopes) && cfg.form.scopes.length > 0) {
+        const scopeSelect = document.getElementById("leadScope");
+        if (scopeSelect) {
+          scopeSelect.innerHTML = cfg.form.scopes
+            .map((label) => `<option value="${escapeAttr(label)}">${escapeHtml(label)}</option>`)
+            .join("");
+        }
+      }
+      if (typeof cfg.form.suburbPlaceholder === "string" && cfg.form.suburbPlaceholder) {
+        const suburbInput = document.getElementById("leadSuburb");
+        if (suburbInput) suburbInput.setAttribute("placeholder", cfg.form.suburbPlaceholder);
+      }
+      if (typeof cfg.form.notesPlaceholder === "string" && cfg.form.notesPlaceholder) {
+        const notesInput = document.getElementById("leadNotes");
+        if (notesInput) notesInput.setAttribute("placeholder", cfg.form.notesPlaceholder);
+      }
     }
 
     if (Array.isArray(cfg.stats) && cfg.stats.length > 0) {
@@ -85,15 +124,18 @@
           .map((line) => `<li>${escapeHtml(line)}</li>`)
           .join("");
 
+        const formatTag = (p) => [p.tag, p.location].filter(Boolean).map(escapeHtml).join(" · ");
+        const formatMetrics = (p) => (p.metrics ? `<div class="project-metrics">${escapeHtml(p.metrics)}</div>` : "");
+
         container.innerHTML = `
           <article class="project-feature">
             <div class="project-media">
               <img src="${escapeAttr(featured.image)}" alt="${escapeAttr(featured.title)}" />
             </div>
             <div>
-              <div class="project-tag">${escapeHtml(featured.tag)} · ${escapeHtml(featured.location)}</div>
+              <div class="project-tag">${formatTag(featured)}</div>
               <h3 class="project-title">${escapeHtml(featured.title)}</h3>
-              <div class="project-metrics">${escapeHtml(featured.metrics)}</div>
+              ${formatMetrics(featured)}
               <p class="project-summary">${escapeHtml(featured.summary)}</p>
               <ul class="project-specs-mini">${featureSpecs}</ul>
               <button type="button" class="btn btn-ghost btn-sm" data-project-id="${escapeAttr(featured.id)}">
@@ -109,9 +151,9 @@
                 <div class="project-media">
                   <img src="${escapeAttr(proj.image)}" alt="${escapeAttr(proj.title)}" />
                 </div>
-                <div class="project-tag">${escapeHtml(proj.tag)} · ${escapeHtml(proj.location)}</div>
+                <div class="project-tag">${formatTag(proj)}</div>
                 <h3 class="project-title">${escapeHtml(proj.title)}</h3>
-                <div class="project-metrics">${escapeHtml(proj.metrics)}</div>
+                ${formatMetrics(proj)}
                 <p class="project-summary">${escapeHtml(proj.summary)}</p>
                 <button type="button" class="btn btn-ghost btn-sm" data-project-id="${escapeAttr(proj.id)}">
                   Inspect Build Specs
@@ -145,13 +187,17 @@
       const list = document.getElementById("endorsementList");
       if (list) {
         list.innerHTML = cfg.endorsements
-          .map(
-            (item) => `
+          .map((item) => {
+            const text = item.quote || item.body || "";
+            const isPlain = Boolean(item.noQuotes || item.isStandard || (!item.quote && item.body));
+            const renderedBody = isPlain ? escapeHtml(text) : `&ldquo;${escapeHtml(text)}&rdquo;`;
+            const metaLine = [item.author || item.title, item.context || item.meta].filter(Boolean).map(escapeHtml).join(" · ");
+            return `
           <blockquote class="endorsement-card">
-            <p class="endorsement-quote">&ldquo;${escapeHtml(item.quote)}&rdquo;</p>
-            <footer class="endorsement-meta">${escapeHtml(item.author)} · ${escapeHtml(item.context)}</footer>
-          </blockquote>`
-          )
+            <p class="endorsement-quote">${renderedBody}</p>
+            ${metaLine ? `<footer class="endorsement-meta">${metaLine}</footer>` : ""}
+          </blockquote>`;
+          })
           .join("");
       }
     }
@@ -260,9 +306,11 @@
       const proj = projects.find((p) => p.id === id);
       if (!proj) return;
 
-      document.getElementById("modalTag").textContent = `${proj.tag} · ${proj.location}`;
+      document.getElementById("modalTag").textContent = [proj.tag, proj.location].filter(Boolean).join(" · ");
       document.getElementById("modalTitle").textContent = proj.title;
-      document.getElementById("modalMetrics").textContent = proj.metrics;
+      const metricsEl = document.getElementById("modalMetrics");
+      metricsEl.textContent = proj.metrics || "";
+      metricsEl.style.display = proj.metrics ? "" : "none";
       document.getElementById("modalSummary").textContent = proj.summary;
       document.getElementById("modalSpecs").innerHTML = (proj.specs || [])
         .map((spec) => `<li>${escapeHtml(spec)}</li>`)
@@ -371,6 +419,10 @@
         });
       }
     );
+
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => ScrollTrigger.refresh());
+    }
   }
 
   document.addEventListener("DOMContentLoaded", () => {

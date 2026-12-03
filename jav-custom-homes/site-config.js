@@ -3,9 +3,9 @@
  */
 window.SITE_CONFIG = {
   meta: {
-    title: "JAV Custom Homes | Architectural Custom Homes & Renovations in Perth",
+    title: "JAV Custom Homes | Custom Home Builder & Renovations in Perth, WA",
     description:
-      "Architectural custom homes and major residential renovations across Perth—engineered for coastal living on fixed-price contracts."
+      "Bespoke custom homes, second-storey additions, and major residential renovations across Perth—delivered with direct builder oversight."
   },
   brand: {
     name: "JAV Custom Homes",
@@ -13,128 +13,142 @@ window.SITE_CONFIG = {
     mobileMarkTop: "JAV",
     mobileMarkBottom: "HOMES",
     estYear: "PERTH, WA",
-    seriesTag: "BESPOKE CUSTOM RESIDENCES",
-    regionTag: "PERTH · COTTESLOE · DALKEITH",
-    licenseNumber: "WA REGISTERED BUILDER",
+    seriesTag: "CUSTOM HOMES & RENOVATIONS",
+    regionTag: "PERTH · WESTERN AUSTRALIA",
+    licenseNumber: "PERTH CUSTOM BUILDER",
     accentColor: "#E85D22"
   },
   contact: {
     email: "info@javcustomhomes.com.au",
-    phone: "+61 8 6100 4820",
-    address: "Perth Western Suburbs Studio",
-    cityLine: "Perth, WA · Custom Homes & Major Renovations",
+    phone: "0489 261 361",
+    address: "Perth Metropolitan Service Area, WA",
+    cityLine: "Perth, WA · Call 0489 261 361",
     ctaLabel: "Book Site Consultation",
-    secondaryCtaLabel: "Explore Built Works"
+    secondaryCtaLabel: "Explore Capabilities"
   },
   hero: {
     leadCopy:
-      "Architectural custom homes and major residential renovations across Perth—engineered for coastal living on fixed-price contracts.",
-    noteTag: "CUSTOM NEW BUILDS · SECOND-STOREY ADDITIONS · FULL RENOVATIONS",
+      "Bespoke custom homes and major residential renovations across Perth—built for WA coastal conditions with direct builder oversight.",
+    noteTag: "CUSTOM NEW BUILDS · SECOND-STOREY ADDITIONS · FULL HOME RENOVATIONS",
     image: "./assets/hero-architecture.jpg",
-    imageAlt: "Cantilevered architectural concrete and glass coastal custom home in Perth at dusk"
+    imageAlt: "Contemporary architectural custom residence in Perth, Western Australia"
   },
   stats: [
-    { value: "100%", label: "Director-Led Builds", detail: "Direct builder accountability on every site" },
-    { value: "Fixed", label: "HIA Cost Clarity", detail: "Itemised lump-sum contract before slab pour" },
-    { value: "Coastal", label: "WA Climate Spec", detail: "Marine-grade materials & solar-passive orientation" },
-    { value: "6 Yr", label: "Structural Guarantee", detail: "Full WA statutory & workmanship backing" }
+    { value: "Direct", label: "Builder-Led Sites", detail: "Talk directly with your builder, not a call centre" },
+    { value: "Fixed", label: "Itemised Contracts", detail: "Transparent WA build pricing before slab pour" },
+    { value: "WA", label: "Coastal Spec", detail: "Materials & orientation built for Perth climate" },
+    { value: "Full", label: "Design to Handover", detail: "New custom builds, extensions & major renovations" }
   ],
   splitShowcase: {
-    eyebrow: "SIGNATURE BUILD TRANSFORMATION",
-    heading: "From raw engineered steel to a light-filled Perth coastal residence.",
+    eyebrow: "STRUCTURAL BUILD PROCESS",
+    heading: "From engineered steel framing to a finished Perth residence.",
     subcopy:
-      "Drag the divider across the living pavilion to compare bare structural framing against completed timber ceilings, natural stone, and commercial glazing.",
+      "Drag the divider to compare bare structural framing against finished timber ceilings, natural stonework, and floor-to-ceiling glazing.",
     leftLabel: "UNBUILT",
-    leftSpec: "01 / STRUCTURAL STEEL PORTAL & SUSPENDED CONCRETE SLAB",
+    leftSpec: "01 / STRUCTURAL STEEL PORTAL & CONCRETE SLAB",
     leftImage: "./assets/split-raw-structure.jpg",
     rightLabel: "BUILT",
-    rightSpec: "02 / HONED LIMESTONE, TIMBER CEILING & DOUBLE GLAZING",
+    rightSpec: "02 / TIMBER CEILING, NATURAL STONE & DOUBLE GLAZING",
     rightImage: "./assets/split-finished-living.jpg"
   },
   projects: [
     {
-      id: "cottesloe-pavilion",
-      tag: "NEW CUSTOM RESIDENCE",
-      title: "Cottesloe Coastal Concrete Pavilion",
+      id: "custom-new-builds",
+      tag: "CORE SERVICE · NEW BUILDS",
+      title: "Bespoke Single & Two-Storey Custom Homes",
       location: "Perth, WA",
-      metrics: "$2.8M BUILD · 440 SQM · 14 MONTHS",
+      metrics: "ARCHITECTURAL BUILDS · SLOPING & NARROW BLOCKS",
       summary:
-        "Two-storey coastal home featuring off-form concrete eaves, marine-grade cedar soffits, and thermally broken glazing engineered for Indian Ocean salt breeze.",
+        "One-off residences designed around your block's aspect, coastal breeze, and family lifestyle—never cookie-cutter project home templates.",
       image: "./assets/hero-architecture.jpg",
       specs: [
-        "Envelope: Marine-grade aluminium glazing + architectural concrete roof planes",
-        "Passive Solar: North-facing living courtyard capturing winter sun",
-        "Joinery: Custom Victorian Ash feature staircase & recessed cabinetry",
-        "Handover: Delivered on fixed contract schedule with zero hidden variations"
+        "Block Tailoring: Engineered for coastal, sloping, and narrow inner-Perth blocks",
+        "Envelope: High-performance glazing, insulation & solar-passive orientation",
+        "Trades: Long-term Perth specialist carpenters, concreters & cabinetmakers",
+        "Transparency: Stage-by-stage progress updates direct from site"
       ]
     },
     {
-      id: "dalkeith-kitchen-bath",
-      tag: "ARCHITECTURAL RENOVATION",
-      title: "Dalkeith Natural Stone Kitchen & Wet-Room",
-      location: "Dalkeith, WA",
-      metrics: "$680K RENOVATION · 240 SQM · 7 MONTHS",
+      id: "major-renovations",
+      tag: "CORE SERVICE · RENOVATIONS",
+      title: "Full-Home Renovations & Architectural Extensions",
+      location: "Perth Metro, WA",
+      metrics: "REAR EXTENSIONS · SECOND STOREYS · STRUCTURAL",
       summary:
-        "Complete rear living extension and monolithic stone kitchen renovation connecting seamlessly to a shaded alfresco deck and lap pool.",
+        "Seamless rear living additions, structural wall removals, and bespoke kitchen-living reconfigurations that respect your home's character.",
       image: "./assets/project-kitchen-bath.jpg",
       specs: [
-        "Stonework: Bookmatched honed travertine island & integrated splashback",
-        "Joinery: Smoked walnut cabinetry with concealed scullery & bar",
-        "Indoor-Outdoor: Flush-threshold stacking sliders to limestone terrace",
-        "Structure: Concealed structural steel beam opening 11m clear span"
+        "Structure: Concealed structural steel beams opening wide indoor-outdoor spans",
+        "Joinery & Stone: Custom kitchens, sculleries & wet-room bathrooms",
+        "Indoor-Outdoor: Flush-threshold stacking doors to alfresco & pool decks",
+        "Approvals: Full WA engineering & local council coordination"
       ]
     },
     {
-      id: "city-beach-residence",
-      tag: "CUSTOM DESIGN-BUILD",
-      title: "City Beach Steel & Timber Residence",
-      location: "City Beach, WA",
-      metrics: "$2.1M BUILD · 360 SQM · 12 MONTHS",
+      id: "pre-construction-clarity",
+      tag: "BUILDER ACCOUNTABILITY",
+      title: "Pre-Construction Feasibility & Fixed-Scope Planning",
+      location: "Western Australia",
+      metrics: "SITE ASSESSMENT · COST CLARITY · SCHEDULE",
       summary:
-        "Elevated single-family coastal home balancing warm acoustic oak ceilings, architectural hearth masonry, and low-maintenance external cladding.",
+        "Early builder involvement alongside your architect or designer to keep structural details buildable and budgets grounded from day one.",
       image: "./assets/split-finished-living.jpg",
       specs: [
-        "Structure: Precision fabricated matte-black steel framing",
-        "Interior: Acoustic oak tongue-and-groove ceiling with linear cove LEDs",
-        "Thermal: 7.5-star NatHERS energy envelope with double glazing",
-        "Site Control: Weekly photo progress logs & single senior supervisor"
+        "Feasibility: Honest site & budget review before you spend on revisions",
+        "Documentation: Clear itemised inclusions & PC allowance schedules",
+        "Supervision: Dedicated site oversight from demolition to key handover",
+        "Direct Line: Call 0489 261 361 or email info@javcustomhomes.com.au"
       ]
     }
   ],
   process: [
     {
-      step: "01 / FEASIBILITY",
-      title: "Block Review & Fixed-Scope Estimate",
-      body: "On-site walk-through of your Perth block, solar orientation review, and transparent itemised build budget within 10 business days."
+      step: "01 / SITE REVIEW",
+      title: "Block Walkthrough & Budget Feasibility",
+      body: "On-site review of your Perth block or existing home, discussing scope, orientation, and realistic build ranges."
     },
     {
       step: "02 / APPROVALS",
-      title: "Engineering & Local Council Coordination",
-      body: "Structural detailing, energy compliance, and WA council approvals coordinated smoothly alongside your architect or building designer."
+      title: "Engineering, Selections & Council",
+      body: "Coordinating structural drawings, energy compliance, and local WA council permits with your designer or architect."
     },
     {
       step: "03 / CONSTRUCTION",
-      title: "Director-Supervised Site Delivery",
-      body: "Trusted Perth specialist trades, weekly milestone photos, and direct access to your builder from siteworks through lock-up."
+      title: "Builder-Supervised Delivery",
+      body: "Trusted Perth trades, weekly site photo logs, and direct communication with your builder at every milestone."
     },
     {
       step: "04 / HANDOVER",
-      title: "Key Handover & WA Structural Backing",
-      body: "Thorough quality walkthrough, full certification handover pack, and statutory structural workmanship warranty."
+      title: "Snag-Free Walkthrough & Backing",
+      body: "Comprehensive final inspection, full WA certification dossier, and statutory structural workmanship backing."
     }
   ],
   endorsements: [
     {
+      noQuotes: true,
       quote:
-        "Building on a tight Cottesloe block could have been a headache, but JAV kept every trade coordinated and delivered our handover right on the week.",
-      author: "Andrew & Michelle S.",
-      context: "Homeowners · Cottesloe Custom Residence"
+        "Your real Perth homeowner reviews and completed project photography drop straight into this section before launch—zero placeholder quotes.",
+      author: "Verified Perth Client Reviews",
+      context: "Synced directly from your live Google & Instagram profiles at handover"
     },
     {
+      noQuotes: true,
       quote:
-        "As an architectural designer in Perth, working with a builder who respects shadow-line tolerances and transparent pricing makes every project effortless.",
-      author: "Simon T.",
-      context: "Principal Designer · Western Suburbs"
+        "Direct builder accountability, clear itemised WA contracts, and hands-on site supervision from siteworks to handover.",
+      author: "The JAV Custom Homes Standard",
+      context: "Perth, WA · Call 0489 261 361"
     }
-  ]
+  ],
+  form: {
+    title: "Book a Perth Block or Renovation Consultation",
+    subtitle: "Share your suburb and build goals—speak directly with your builder.",
+    scopes: [
+      "New Custom Home Build",
+      "Second-Storey Addition",
+      "Major Home Renovation & Extension",
+      "Pre-Construction Feasibility Review"
+    ],
+    suburbPlaceholder: "e.g. Cottesloe 6011 / Dalkeith 6009",
+    notesPlaceholder: "Block details, architectural plans status, or target build timeframe..."
+  }
 };
