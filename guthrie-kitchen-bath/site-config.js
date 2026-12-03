@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
     seriesTag: "KITCHEN & BATH DESIGN-BUILD",
     regionTag: "NASHVILLE · BRENTWOOD · FRANKLIN",
     licenseNumber: "LICENSED & INSURED · TN",
-    accentColor: "#E85D22"
+    accentColor: "#1F4A3D"
   },
   contact: {
     email: "mike@gk-bp.com",

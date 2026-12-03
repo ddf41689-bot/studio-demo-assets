@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
     seriesTag: "FAMILY KITCHEN & BATH REMODELING",
     regionTag: "NASHVILLE · GREATER DAVIDSON COUNTY",
     licenseNumber: "FAMILY OWNED & INSURED",
-    accentColor: "#E85D22"
+    accentColor: "#1F4A3D"
   },
   contact: {
     email: "hantelkitchens@yahoo.com",

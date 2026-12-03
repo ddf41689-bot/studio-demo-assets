@@ -1,23 +1,35 @@
 (function () {
   const cfg = window.SITE_CONFIG || {};
+  const LEGACY_YULUX_ACCENTS = new Set(["#e85d22", "#cf4e18", "#ff4d1c"]);
 
   function getNested(obj, path) {
     return path.split(".").reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), obj);
   }
 
-  function applyConfig() {
-    if (cfg.brand && cfg.brand.accentColor) {
-      document.documentElement.style.setProperty("--accent-signal", cfg.brand.accentColor);
-    }
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
 
-    if (cfg.hero && cfg.hero.image) {
-      document.documentElement.style.setProperty("--hero-photo", `url("${cfg.hero.image}")`);
+  function escapeAttr(str) {
+    return escapeHtml(str);
+  }
+
+  function applyConfig() {
+    if (cfg.brand && typeof cfg.brand.accentColor === "string") {
+      const normalized = cfg.brand.accentColor.trim().toLowerCase();
+      if (normalized && !LEGACY_YULUX_ACCENTS.has(normalized)) {
+        document.documentElement.style.setProperty("--accent-brand", cfg.brand.accentColor.trim());
+      }
     }
 
     if (cfg.meta && cfg.meta.title) {
       document.title = cfg.meta.title;
     } else if (cfg.brand && cfg.brand.name) {
-      document.title = `${cfg.brand.name} | Custom Homes & Architectural Renovations`;
+      document.title = `${cfg.brand.name} | Residential Construction & Remodeling`;
     }
 
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -34,6 +46,17 @@
         el.textContent = val;
       }
     });
+
+    const headlineEl = document.getElementById("heroHeadline");
+    if (headlineEl) {
+      const explicitHeadline = cfg.hero && typeof cfg.hero.headline === "string" ? cfg.hero.headline.trim() : "";
+      const brandFallback = cfg.brand && typeof cfg.brand.name === "string" ? cfg.brand.name.trim() : "";
+      if (explicitHeadline) {
+        headlineEl.textContent = explicitHeadline;
+      } else if (brandFallback) {
+        headlineEl.textContent = brandFallback;
+      }
+    }
 
     document.querySelectorAll("[data-bind-src]").forEach((el) => {
       const val = getNested(cfg, el.getAttribute("data-bind-src"));
@@ -119,20 +142,19 @@
       const container = document.getElementById("projectsContainer");
       if (container) {
         const [featured, ...rest] = cfg.projects;
+        const formatTag = (p) => [p.tag, p.location].filter(Boolean).map(escapeHtml).join(" · ");
+        const formatMetrics = (p) => (p.metrics ? `<div class="project-metrics">${escapeHtml(p.metrics)}</div>` : "");
         const featureSpecs = (featured.specs || [])
           .slice(0, 3)
           .map((line) => `<li>${escapeHtml(line)}</li>`)
           .join("");
-
-        const formatTag = (p) => [p.tag, p.location].filter(Boolean).map(escapeHtml).join(" · ");
-        const formatMetrics = (p) => (p.metrics ? `<div class="project-metrics">${escapeHtml(p.metrics)}</div>` : "");
 
         container.innerHTML = `
           <article class="project-feature">
             <div class="project-media">
               <img src="${escapeAttr(featured.image)}" alt="${escapeAttr(featured.title)}" />
             </div>
-            <div>
+            <div class="project-feature-copy">
               <div class="project-tag">${formatTag(featured)}</div>
               <h3 class="project-title">${escapeHtml(featured.title)}</h3>
               ${formatMetrics(featured)}
@@ -146,8 +168,8 @@
           <div class="projects-grid">
             ${rest
               .map(
-                (proj) => `
-              <article class="project-card">
+                (proj, idx) => `
+              <article class="project-card ${idx === 0 ? "project-card-wide" : "project-card-narrow"}">
                 <div class="project-media">
                   <img src="${escapeAttr(proj.image)}" alt="${escapeAttr(proj.title)}" />
                 </div>
@@ -169,16 +191,21 @@
       const processGrid = document.getElementById("processGrid");
       if (processGrid) {
         processGrid.innerHTML = cfg.process
-          .map(
-            (step) => `
+          .map((step, idx) => {
+            const rawStep = String(step.step || `0${idx + 1}`);
+            const parts = rawStep.split("/").map((s) => s.trim());
+            const num = parts[0] || `0${idx + 1}`;
+            const kicker = step.kicker || parts[1] || "";
+            return `
           <article class="process-step">
-            <div class="process-num">${escapeHtml(step.step)}</div>
-            <div>
-              <h3 class="process-title">${escapeHtml(step.title)}</h3>
-              <p class="process-body">${escapeHtml(step.body)}</p>
+            <div class="process-step-head">
+              <span class="process-num">${escapeHtml(num)}</span>
+              ${kicker ? `<span class="process-kicker">${escapeHtml(kicker)}</span>` : ""}
             </div>
-          </article>`
-          )
+            <h3 class="process-title">${escapeHtml(step.title)}</h3>
+            <p class="process-body">${escapeHtml(step.body)}</p>
+          </article>`;
+          })
           .join("");
       }
     }
@@ -191,7 +218,10 @@
             const text = item.quote || item.body || "";
             const isPlain = Boolean(item.noQuotes || item.isStandard || (!item.quote && item.body));
             const renderedBody = isPlain ? escapeHtml(text) : `&ldquo;${escapeHtml(text)}&rdquo;`;
-            const metaLine = [item.author || item.title, item.context || item.meta].filter(Boolean).map(escapeHtml).join(" · ");
+            const metaLine = [item.author || item.title, item.context || item.meta]
+              .filter(Boolean)
+              .map(escapeHtml)
+              .join(" · ");
             return `
           <blockquote class="endorsement-card">
             <p class="endorsement-quote">${renderedBody}</p>
@@ -206,18 +236,6 @@
     if (yearEl) {
       yearEl.textContent = String(new Date().getFullYear());
     }
-  }
-
-  function escapeHtml(str) {
-    return String(str ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  function escapeAttr(str) {
-    return escapeHtml(str);
   }
 
   function setupMobileDrawer() {
@@ -238,61 +256,6 @@
     drawer.querySelectorAll(".drawer-link").forEach((link) => {
       link.addEventListener("click", () => setDrawer(false));
     });
-  }
-
-  function setupSplitComparator() {
-    const stage = document.getElementById("splitStage");
-    const handle = document.getElementById("splitHandle");
-    if (!stage || !handle) return;
-
-    let userHasDragged = false;
-    let isDragging = false;
-    let currentPercent = 52;
-
-    function setSplit(pct) {
-      const clamped = Math.max(5, Math.min(95, pct));
-      currentPercent = clamped;
-      stage.style.setProperty("--split-pos", `${clamped.toFixed(2)}%`);
-      handle.setAttribute("aria-valuenow", String(Math.round(clamped)));
-    }
-
-    function updateFromPointer(clientX) {
-      const rect = stage.getBoundingClientRect();
-      if (rect.width <= 0) return;
-      const pct = ((clientX - rect.left) / rect.width) * 100;
-      setSplit(pct);
-    }
-
-    stage.addEventListener("pointerdown", (e) => {
-      userHasDragged = true;
-      isDragging = true;
-      stage.setPointerCapture?.(e.pointerId);
-      updateFromPointer(e.clientX);
-    });
-
-    stage.addEventListener("pointermove", (e) => {
-      if (!isDragging) return;
-      updateFromPointer(e.clientX);
-    });
-
-    window.addEventListener("pointerup", () => {
-      isDragging = false;
-    });
-
-    handle.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowLeft") {
-        userHasDragged = true;
-        setSplit(currentPercent - 5);
-      } else if (e.key === "ArrowRight") {
-        userHasDragged = true;
-        setSplit(currentPercent + 5);
-      }
-    });
-
-    return {
-      isUserControlled: () => userHasDragged,
-      setSplit
-    };
   }
 
   function setupModal() {
@@ -347,14 +310,14 @@
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const name = form.querySelector("#leadName")?.value?.trim() || "Client";
-      const targetEmail = (cfg.contact && cfg.contact.email) || "our studio";
+      const targetEmail = (cfg.contact && cfg.contact.email) || "our team";
       status.textContent = `Thank you, ${name}. Inquiry details captured for walkthrough review — when published on your live domain, this form delivers straight to ${targetEmail}.`;
       status.classList.add("is-visible");
       form.reset();
     });
   }
 
-  function setupGsapAnimations(splitApi) {
+  function setupGsapAnimations() {
     if (!window.gsap || !window.ScrollTrigger) return;
     const { gsap, ScrollTrigger } = window;
     gsap.registerPlugin(ScrollTrigger);
@@ -362,7 +325,7 @@
     const mm = gsap.matchMedia();
     mm.add(
       {
-        isDesktop: "(min-width: 721px)",
+        isDesktop: "(min-width: 1025px)",
         reduceMotion: "(prefers-reduced-motion: reduce)"
       },
       (context) => {
@@ -371,34 +334,10 @@
 
         if (isDesktop) {
           gsap.fromTo(
-            ".hero-portal-frame",
-            { y: 16 },
-            {
-              y: 0,
-              duration: 0.85,
-              ease: "power3.out",
-              clearProps: "y"
-            }
+            ".hero-content",
+            { y: 14 },
+            { y: 0, duration: 0.75, ease: "power3.out", clearProps: "y" }
           );
-        }
-
-        if (splitApi) {
-          const proxy = { pos: 34 };
-          gsap.to(proxy, {
-            pos: 70,
-            ease: "none",
-            scrollTrigger: {
-              trigger: "#splitStage",
-              start: "top 80%",
-              end: "bottom 25%",
-              scrub: 0.5
-            },
-            onUpdate: () => {
-              if (!splitApi.isUserControlled()) {
-                splitApi.setSplit(proxy.pos);
-              }
-            }
-          });
         }
 
         ScrollTrigger.batch(".process-step", {
@@ -407,10 +346,10 @@
           onEnter: (batch) =>
             gsap.fromTo(
               batch,
-              { y: 18 },
+              { y: 14 },
               {
                 y: 0,
-                duration: 0.6,
+                duration: 0.55,
                 stagger: 0.08,
                 ease: "power2.out",
                 clearProps: "y"
@@ -428,9 +367,8 @@
   document.addEventListener("DOMContentLoaded", () => {
     applyConfig();
     setupMobileDrawer();
-    const splitApi = setupSplitComparator();
     setupModal();
     setupForm();
-    setupGsapAnimations(splitApi);
+    setupGsapAnimations();
   });
 })();

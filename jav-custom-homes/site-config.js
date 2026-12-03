@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
     seriesTag: "CUSTOM HOMES & RENOVATIONS",
     regionTag: "PERTH · WESTERN AUSTRALIA",
     licenseNumber: "PERTH CUSTOM BUILDER",
-    accentColor: "#E85D22"
+    accentColor: "#1D3B53"
   },
   contact: {
     email: "info@javcustomhomes.com.au",

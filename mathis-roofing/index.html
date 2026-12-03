@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanguard Architectural Builders | Custom Homes &amp; Architectural Renovations</title>
+    <title>Vanguard Residential Builders | Custom Homes &amp; Remodeling</title>
     <meta
       name="description"
-      content="Architectural concrete, structural steel, and custom timber residences delivered on fixed schedules and transparent cost-to-complete contracts."
+      content="Custom residential construction, full home remodeling, and structural renovations delivered on fixed schedules with written line-item pricing."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
@@ -28,10 +28,9 @@
         </a>
 
         <nav class="nav-links" aria-label="Primary Navigation">
-          <a href="#split-showcase">Raw &rarr; Built</a>
-          <a href="#projects">Selected Builds</a>
-          <a href="#process">Build Process</a>
-          <a href="#contact">Consult</a>
+          <a href="#projects">Services &amp; Work</a>
+          <a href="#process">Our Process</a>
+          <a href="#contact">Free Estimate</a>
         </nav>
 
         <div class="header-actions">
@@ -42,7 +41,7 @@
             data-bind-tel="contact.phone"
             aria-label="Call our team directly"
           >
-            <svg class="phone-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <svg class="phone-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
             <span class="header-phone-num" data-bind="contact.phone">+61 2 8000 4120</span>
@@ -75,225 +74,112 @@
         </button>
       </div>
       <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
-        <a href="#split-showcase" class="drawer-link">Raw &rarr; Built</a>
-        <a href="#projects" class="drawer-link">Selected Builds</a>
-        <a href="#process" class="drawer-link">Build Process</a>
-        <a href="#contact" class="drawer-link">Consult</a>
+        <a href="#projects" class="drawer-link">Services &amp; Work</a>
+        <a href="#process" class="drawer-link">Our Process</a>
+        <a href="#contact" class="drawer-link">Free Estimate</a>
       </nav>
       <div class="mobile-drawer-meta">
         <span data-bind="brand.licenseNumber">LIC. #NSW-318492C</span>
         <a href="tel:+61280004120" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">+61 2 8000 4120</a>
-        <a href="mailto:projects@vanguardbuilds-demo.com" data-bind="contact.email" data-bind-href="mailto:projects@vanguardbuilds-demo.com">projects@vanguardbuilds-demo.com</a>
+        <a href="mailto:projects@vanguardbuilds-demo.com" data-bind="contact.email" data-bind-href="mailto:projects@vanguardbuilds-demo.com">
+          projects@vanguardbuilds-demo.com
+        </a>
       </div>
     </div>
 
     <main id="top">
-      <!-- HERO: Architectural Wordmark + Perspective Pavilion Portal -->
-      <section class="hero" aria-label="Studio Overview">
-        <div class="container">
-          <div class="hero-top-meta">
-            <div class="spec-stamp">
-              <span class="spec-bar" aria-hidden="true"></span>
-              <div class="spec-lines">
-                <div data-bind="brand.estYear">EST. 2011</div>
-                <div data-bind="brand.seriesTag">ARCHITECTURAL RESIDENCES</div>
-                <div data-bind="brand.regionTag">SYDNEY · MELBOURNE · AUSTIN</div>
-              </div>
-            </div>
-            <div class="hero-location-pill" data-bind="contact.cityLine">
-              Sydney NSW · Custom Design &amp; Build
-            </div>
-          </div>
+      <!-- HERO: Full-Bleed Architectural Photography + High-Conversion Left Column -->
+      <section class="hero" aria-label="Company Overview">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="./assets/hero-architecture.jpg"
+            alt="Custom residential concrete, cedar, and glass home at dusk"
+            class="hero-bg-img"
+            data-bind-src="hero.image"
+            data-bind-alt="hero.imageAlt"
+          />
+          <div class="hero-scrim"></div>
+        </div>
 
-          <!-- Desktop Centerpiece -->
-          <div class="hero-stage">
-            <div class="hero-wordmark-wrap">
-              <h1 class="hero-wordmark" data-bind="brand.shortMark">VANGUARD</h1>
-            </div>
-            <div class="hero-portal-frame">
-              <img
-                src="./assets/hero-architecture.jpg"
-                alt="Cantilevered board-formed concrete and floor-to-ceiling architectural glass residence at dusk"
-                class="hero-portal-img"
-                data-bind-src="hero.image"
-                data-bind-alt="hero.imageAlt"
-              />
-              <span class="hero-portal-tag" data-bind="hero.noteTag">
-                NEW BUILDS &amp; FULL ARCHITECTURAL RENOVATIONS
-              </span>
-            </div>
-          </div>
-
-          <!-- Mobile Dedicated Re-composition -->
-          <div class="hero-mobile-composition">
-            <div class="mobile-portal-card">
-              <img
-                src="./assets/hero-architecture.jpg"
-                alt="Cantilevered concrete and glass residence"
-                class="mobile-portal-img"
-                data-bind-src="hero.image"
-                data-bind-alt="hero.imageAlt"
-              />
-              <div class="mobile-portal-wordmark" aria-hidden="true">
-                <span data-bind="brand.mobileMarkTop">VAN</span>
-                <span data-bind="brand.mobileMarkBottom">GUARD</span>
-              </div>
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-meta-line">
+              <span data-bind="brand.estYear">EST. 2011</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span data-bind="brand.seriesTag">CUSTOM HOMES &amp; RENOVATIONS</span>
             </div>
 
-            <div class="mobile-spec-block">
-              <span class="mobile-orange-rule" aria-hidden="true"></span>
-              <div class="mobile-spec-lines">
-                <div data-bind="brand.estYear">EST. 2011</div>
-                <div data-bind="brand.seriesTag">ARCHITECTURAL RESIDENCES</div>
-                <div data-bind="brand.regionTag">SYDNEY · MELBOURNE · AUSTIN</div>
-              </div>
-              <p class="mobile-lead-copy" data-bind="hero.leadCopy">
-                Architectural concrete, structural steel, and custom timber residences delivered on fixed schedules and transparent cost-to-complete contracts.
-              </p>
-              <div class="mobile-cta-stack">
-                <a href="#contact" class="btn btn-signal" data-bind="contact.ctaLabel">
-                  Book Site Walkthrough
-                </a>
-                <a href="#projects" class="btn btn-ghost" data-bind="contact.secondaryCtaLabel">
-                  Explore Built Works
-                </a>
-              </div>
-            </div>
-          </div>
+            <h1 class="hero-headline" id="heroHeadline" data-bind="hero.headline">
+              Vanguard Residential Builders
+            </h1>
 
-          <!-- Desktop Bottom Anchor Bar -->
-          <div class="hero-bottom-bar">
-            <div class="hero-lead-group">
-              <span class="hero-lead-tag" data-bind="brand.name">Vanguard Architectural Builders</span>
-              <p class="hero-lead-copy" data-bind="hero.leadCopy">
-                Architectural concrete, structural steel, and custom timber residences delivered on fixed schedules and transparent cost-to-complete contracts.
-              </p>
-            </div>
-            <div class="hero-cta-group">
-              <a href="#projects" class="btn btn-ghost" data-bind="contact.secondaryCtaLabel">
-                Explore Built Works
-              </a>
-              <a href="#contact" class="btn btn-signal" data-bind="contact.ctaLabel">
+            <p class="hero-lead" data-bind="hero.leadCopy">
+              Custom homes, full architectural renovations, and structural remodeling delivered on fixed schedules and written line-item contracts.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-light" data-bind="contact.ctaLabel">
                 Book Site Walkthrough
               </a>
+              <a href="#projects" class="btn btn-outline-light" data-bind="contact.secondaryCtaLabel">
+                Explore Built Works
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-footer-strip">
+            <div class="hero-scope-note" data-bind="hero.noteTag">
+              NEW BUILDS &amp; FULL ARCHITECTURAL RENOVATIONS
+            </div>
+            <div class="hero-region-note" data-bind="contact.cityLine">
+              Sydney NSW · Custom Design &amp; Build
             </div>
           </div>
         </div>
       </section>
 
-      <!-- HARD FACTS PROOF STRIP -->
-      <section class="proof-strip" aria-label="Builder Credentials">
+      <!-- MINIMALIST TRUST CREDENTIALS BAR -->
+      <section class="proof-strip" aria-label="Company Credentials">
         <div class="container">
           <div class="proof-grid" id="statsGrid">
             <article class="proof-item">
               <div class="proof-value">14+</div>
               <div class="proof-label">Years Licensed</div>
-              <div class="proof-detail">Residential &amp; architectural builds</div>
+              <div class="proof-detail">Residential &amp; architectural construction</div>
             </article>
             <article class="proof-item">
               <div class="proof-value">4.9&#9733;</div>
-              <div class="proof-label">Google Rating</div>
-              <div class="proof-detail">Verified homeowner &amp; architect reviews</div>
+              <div class="proof-label">Homeowner Rating</div>
+              <div class="proof-detail">Verified Google &amp; architect reviews</div>
             </article>
             <article class="proof-item">
               <div class="proof-value">100%</div>
-              <div class="proof-label">Fixed-Price Clarity</div>
-              <div class="proof-detail">Stage-by-stage cost schedule in writing</div>
+              <div class="proof-label">Written Fixed Scope</div>
+              <div class="proof-detail">Clear line-item allowances before start</div>
             </article>
             <article class="proof-item">
               <div class="proof-value">10 Yr</div>
-              <div class="proof-label">Structural Warranty</div>
-              <div class="proof-detail">Backed by licensed engineering sign-off</div>
+              <div class="proof-label">Structural Backing</div>
+              <div class="proof-detail">Documented workmanship &amp; engineering warranty</div>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- SIGNATURE INTERACTIVE REVEAL: UNBUILT / BUILT -->
-      <section class="split-section" id="split-showcase">
-        <div class="container">
-          <div class="split-header">
-            <div>
-              <div class="section-eyebrow" data-bind="splitShowcase.eyebrow">
-                SIGNATURE BUILD TRANSFORMATION
-              </div>
-              <h2 class="section-title" data-bind="splitShowcase.heading">
-                From raw structural steel to finished handover.
-              </h2>
-            </div>
-            <p class="split-subcopy" data-bind="splitShowcase.subcopy">
-              Scroll or drag the structural mullion across the room to compare bare slab-and-steel framing against the completed timber, travertine, and glazing finish.
-            </p>
-          </div>
-
-          <div class="split-stage-wrap">
-            <div class="split-stage" id="splitStage">
-              <div class="split-layer">
-                <img
-                  src="./assets/split-finished-living.jpg"
-                  alt="Completed architectural living pavilion with oak ceiling, travertine hearth and coastal views"
-                  data-bind-src="splitShowcase.rightImage"
-                />
-              </div>
-
-              <div class="split-layer split-layer-raw">
-                <img
-                  src="./assets/split-raw-structure.jpg"
-                  alt="Raw board-formed concrete walls and structural steel roof trusses during construction"
-                  data-bind-src="splitShowcase.leftImage"
-                />
-              </div>
-
-              <div class="split-scrim" aria-hidden="true"></div>
-
-              <div class="split-label-block split-label-left">
-                <div class="split-big-word" data-bind="splitShowcase.leftLabel">UNBUILT</div>
-                <div class="split-spec-text" data-bind="splitShowcase.leftSpec">
-                  01 / EXPOSED STEEL TRUSS &amp; BOARD-FORMED CONCRETE
-                </div>
-              </div>
-
-              <div class="split-label-block split-label-right">
-                <div class="split-big-word" data-bind="splitShowcase.rightLabel">BUILT</div>
-                <div class="split-spec-text" data-bind="splitShowcase.rightSpec">
-                  02 / HONED TRAVERTINE, OAK CEILING &amp; LOW-IRON GLAZING
-                </div>
-              </div>
-
-              <div class="split-divider" id="splitDivider">
-                <button
-                  type="button"
-                  class="split-handle"
-                  id="splitHandle"
-                  role="slider"
-                  aria-label="Compare raw structure and finished residence"
-                  aria-valuemin="5"
-                  aria-valuemax="95"
-                  aria-valuenow="52"
-                >
-                  &larr; DRAG / SCROLL &rarr;
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SELECTED BUILT WORKS -->
+      <!-- ASYMMETRIC EDITORIAL PORTFOLIO / CORE SERVICES -->
       <section class="projects-section" id="projects">
         <div class="container">
           <div class="section-head">
             <div>
-              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SELECTED BUILT WORKS</div>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SERVICES &amp; SELECTED WORK</div>
               <h2 class="section-title" data-bind="sections.projectsHeading">Built on fixed schedules, backed in writing.</h2>
             </div>
             <p class="section-head-note" data-bind="sections.projectsNote">
-              Every project is delivered directly by our in-house site supervisors and long-term licensed trade partners.
+              Every project is managed directly by our in-house site supervisors and long-term licensed trade partners.
             </p>
           </div>
 
           <div id="projectsContainer">
-            <!-- Rendered and hydrated cleanly by app.js from site.config.js (with static semantic defaults below) -->
             <article class="project-feature">
               <div class="project-media">
                 <img
@@ -301,17 +187,17 @@
                   alt="Mosman Headland Concrete Pavilion"
                 />
               </div>
-              <div>
+              <div class="project-feature-copy">
                 <div class="project-tag">NEW CUSTOM RESIDENCE · Sydney, NSW</div>
                 <h3 class="project-title">Mosman Headland Concrete Pavilion</h3>
-                <div class="project-metrics">$4.6M BUILD · 510 SQM · 15 MONTHS</div>
+                <div class="project-metrics">ARCHITECTURAL CONCRETE · CEDAR SOFFITS · COASTAL SPEC</div>
                 <p class="project-summary">
                   Cantilevered off-form concrete roof planes over marine-grade cedar soffits and thermally broken floor-to-ceiling glazing engineered for coastal wind loads.
                 </p>
                 <ul class="project-specs-mini">
                   <li>Foundation: Deep rock-anchored concrete piers on 24° sandstone slope</li>
                   <li>Envelope: Board-formed architectural concrete + western red cedar soffit</li>
-                  <li>Glazing: 3.4m acoustic thermally broken double glazing (Uw 1.4)</li>
+                  <li>Glazing: 3.4m acoustic thermally broken double glazing</li>
                 </ul>
                 <button type="button" class="btn btn-ghost btn-sm" data-project-id="headland-pavilion">
                   Inspect Build Specs
@@ -320,36 +206,36 @@
             </article>
 
             <div class="projects-grid">
-              <article class="project-card">
+              <article class="project-card project-card-wide">
                 <div class="project-media">
                   <img
                     src="./assets/project-kitchen-bath.jpg"
                     alt="Toorak Travertine Kitchen &amp; Courtyard"
                   />
                 </div>
-                <div class="project-tag">ARCHITECTURAL KITCHEN &amp; BATH · Melbourne, VIC</div>
+                <div class="project-tag">KITCHEN &amp; BATH REMODELING · Melbourne, VIC</div>
                 <h3 class="project-title">Toorak Travertine Kitchen &amp; Courtyard</h3>
-                <div class="project-metrics">$1.4M RENOVATION · 280 SQM · 7 MONTHS</div>
+                <div class="project-metrics">CUSTOM JOINERY · NATURAL STONE · STRUCTURAL BEAM</div>
                 <p class="project-summary">
-                  Full structural gut-out and architectural kitchen-courtyard reconfiguration anchored by monolithic honed stone joinery and concealed pocket glazing.
+                  Full structural gut-out and kitchen-courtyard reconfiguration anchored by monolithic honed stone joinery and concealed pocket glazing.
                 </p>
                 <button type="button" class="btn btn-ghost btn-sm" data-project-id="monolith-courtyard">
                   Inspect Build Specs
                 </button>
               </article>
 
-              <article class="project-card">
+              <article class="project-card project-card-narrow">
                 <div class="project-media">
                   <img
                     src="./assets/split-finished-living.jpg"
-                    alt="Avalon Ridge Steel & Timber House"
+                    alt="Avalon Ridge Steel &amp; Timber House"
                   />
                 </div>
-                <div class="project-tag">PASSIVE SOLAR DESIGN-BUILD · Northern Beaches, NSW</div>
+                <div class="project-tag">WHOLE-HOME RENOVATION · Northern Beaches, NSW</div>
                 <h3 class="project-title">Avalon Ridge Steel &amp; Timber House</h3>
-                <div class="project-metrics">$3.2M BUILD · 390 SQM · 12 MONTHS</div>
+                <div class="project-metrics">PORTAL STEEL · OAK CEILING · HYDRONIC SLAB</div>
                 <p class="project-summary">
-                  Single-level architectural living pavilion maximizing north-facing winter solar gain while framing uninterrupted native coastal reserve views.
+                  Single-level living pavilion maximizing winter solar gain while opening cleanly to coastal reserve views.
                 </p>
                 <button type="button" class="btn btn-ghost btn-sm" data-project-id="avalon-ridge-house">
                   Inspect Build Specs
@@ -360,86 +246,97 @@
         </div>
       </section>
 
-      <!-- SEQUENTIAL 4-STAGE PROCESS -->
+      <!-- CLEAN STEPPED PROCESS -->
       <section class="process-section" id="process">
         <div class="container">
           <div class="section-head">
             <div>
-              <div class="section-eyebrow" data-bind="sections.processEyebrow">FIXED-SCHEDULE EXECUTION</div>
-              <h2 class="section-title" data-bind="sections.processHeading">Four steps from site walk to handover.</h2>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">HOW WE WORK</div>
+              <h2 class="section-title" data-bind="sections.processHeading">Straightforward delivery from site walk to handover.</h2>
             </div>
             <p class="section-head-note" data-bind="sections.processNote">
-              Zero surprise variations. You know every allowance, milestone date, and inspection sign-off before ground is broken.
+              No surprise change orders. You approve every allowance, milestone date, and inspection before work starts.
             </p>
           </div>
 
           <div class="process-grid" id="processGrid">
             <article class="process-step">
-              <div class="process-num">01 / FEASIBILITY</div>
-              <div>
-                <h3 class="process-title">Site Feasibility &amp; Fixed-Scope Estimate</h3>
-                <p class="process-body">
-                  On-site walk-through, soil &amp; slope review, and transparent line-item construction budget within 10 business days.
-                </p>
+              <div class="process-step-head">
+                <span class="process-num">01</span>
+                <span class="process-kicker">FEASIBILITY</span>
               </div>
+              <h3 class="process-title">Site Walk &amp; Written Estimate</h3>
+              <p class="process-body">
+                On-site walkthrough, structural review, and a clear line-item written proposal before any commitment.
+              </p>
             </article>
             <article class="process-step">
-              <div class="process-num">02 / ENGINEERING</div>
-              <div>
-                <h3 class="process-title">Engineering &amp; Council Coordination</h3>
-                <p class="process-body">
-                  Structural steel detailing, energy compliance, and permit documentation coordinated directly with your architect or our studio partners.
-                </p>
+              <div class="process-step-head">
+                <span class="process-num">02</span>
+                <span class="process-kicker">PLANNING</span>
               </div>
+              <h3 class="process-title">Permits &amp; Pre-Staged Materials</h3>
+              <p class="process-body">
+                Drawings, trade permits, and long-lead materials confirmed and staged ahead of demolition day.
+              </p>
             </article>
             <article class="process-step">
-              <div class="process-num">03 / CONSTRUCTION</div>
-              <div>
-                <h3 class="process-title">Dedicated Site Supervision</h3>
-                <p class="process-body">
-                  Weekly photo &amp; milestone logs, licensed specialist trades, and one senior project director accountable from demolition to lock-up.
-                </p>
+              <div class="process-step-head">
+                <span class="process-num">03</span>
+                <span class="process-kicker">CONSTRUCTION</span>
               </div>
+              <h3 class="process-title">Clean, Supervised Build</h3>
+              <p class="process-body">
+                Licensed trades, protected job sites, and weekly progress updates from one dedicated project lead.
+              </p>
             </article>
             <article class="process-step">
-              <div class="process-num">04 / HANDOVER</div>
-              <div>
-                <h3 class="process-title">Key Handover &amp; 10-Year Structural Backing</h3>
-                <p class="process-body">
-                  Comprehensive snag-free walkthrough, full certification dossier, and documented 10-year structural workmanship warranty.
-                </p>
+              <div class="process-step-head">
+                <span class="process-num">04</span>
+                <span class="process-kicker">HANDOVER</span>
               </div>
+              <h3 class="process-title">Final Walkthrough &amp; Warranty</h3>
+              <p class="process-body">
+                Detailed punch-list inspection, full closeout documentation, and written workmanship backing.
+              </p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- ENDORSEMENTS & CLOSING CONSULTATION BAND -->
+      <!-- HIGH-CONTRAST 2-COLUMN ESTIMATE BAND -->
       <section class="closing-section" id="contact">
         <div class="container closing-grid">
           <div>
-            <div class="section-eyebrow" data-bind="sections.contactEyebrow">START YOUR PROJECT</div>
+            <div class="section-eyebrow section-eyebrow-light" data-bind="sections.contactEyebrow">FREE ESTIMATE</div>
             <h2 class="section-title" data-bind="sections.contactHeading">
-              One accountable builder from structural slab to key handover.
+              One accountable team from first walkthrough to final sign-off.
             </h2>
 
             <div class="endorsement-list" id="endorsementList">
               <blockquote class="endorsement-card">
                 <p class="endorsement-quote">
-                  &ldquo;They resolved a complex cantilevered steel roof detail our previous tender couldn&rsquo;t price cleanly—and hit handover day to the week.&rdquo;
+                  &ldquo;They solved a complex structural roof detail other bidders couldn&rsquo;t price cleanly—and hit handover day to the week.&rdquo;
                 </p>
                 <footer class="endorsement-meta">
-                  Marcus &amp; Claire H. · Homeowners · Mosman Headland Pavilion
+                  Marcus &amp; Claire H. · Homeowners · Mosman Headland
                 </footer>
               </blockquote>
               <blockquote class="endorsement-card">
                 <p class="endorsement-quote">
-                  &ldquo;As the project architect, having a builder who holds tight tolerances on structural steel and off-form concrete joints makes every site visit effortless.&rdquo;
+                  &ldquo;Clear written pricing, tidy daily job sites, and direct communication with the builder from start to finish.&rdquo;
                 </p>
                 <footer class="endorsement-meta">
-                  Julian Vance, AIA · Principal Architect · Vance Studio
+                  Julian Vance, AIA · Project Architect
                 </footer>
               </blockquote>
+            </div>
+
+            <div class="closing-direct-call" data-phone-only>
+              <span class="closing-direct-label">PREFER TO CALL DIRECTLY?</span>
+              <a href="tel:+61280004120" class="closing-direct-num" data-bind="contact.phone" data-bind-tel="contact.phone">
+                +61 2 8000 4120
+              </a>
             </div>
           </div>
 
@@ -483,10 +380,10 @@
                 </div>
               </div>
               <div class="form-submit-row">
-                <button type="submit" class="btn btn-inverse" data-bind="contact.ctaLabel">
+                <button type="submit" class="btn btn-light" data-bind="contact.ctaLabel">
                   Book Site Walkthrough
                 </button>
-                <span class="form-note" data-bind="form.note">Direct builder response · Zero obligation</span>
+                <span class="form-note" data-bind="form.note">Direct builder response · No obligation</span>
               </div>
               <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
             </form>
@@ -498,7 +395,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>
-          <span data-bind="brand.name">Vanguard Architectural Builders</span> ·
+          <span data-bind="brand.name">Vanguard Residential Builders</span> ·
           <span data-bind="brand.licenseNumber">LIC. #NSW-318492C</span> ·
           &copy; <span id="copyrightYear">2026</span>
         </div>
@@ -523,7 +420,7 @@
         <div class="project-metrics" id="modalMetrics"></div>
         <p class="project-summary" id="modalSummary"></p>
         <ul class="project-specs-mini" id="modalSpecs"></ul>
-        <a href="#contact" class="btn btn-primary" id="modalCta">Discuss a Similar Build</a>
+        <a href="#contact" class="btn btn-primary" id="modalCta">Discuss a Similar Project</a>
       </div>
     </div>
 

@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
     seriesTag: "LUXURY HOME RENOVATIONS",
     regionTag: "ATLANTA · BUCKHEAD · DECATUR",
     licenseNumber: "LICENSED GEORGIA GC",
-    accentColor: "#E85D22"
+    accentColor: "#1D3B53"
   },
   contact: {
     email: "info@hamlingroup.com",

@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
     seriesTag: "ROOFING & EXTERIOR CONSTRUCTION",
     regionTag: "DALLAS · NORTH TEXAS · METROPLEX",
     licenseNumber: "FAMILY OWNED · 35+ YEARS",
-    accentColor: "#E85D22"
+    accentColor: "#1D3B53"
   },
   contact: {
     email: "sales@mathisroofing.com",
