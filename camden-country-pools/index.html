@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solaterra Outdoor Architecture | Landscaping, Hardscaping &amp; Custom Pools</title>
+    <meta
+      name="description"
+      content="Architectural stone patios, custom concrete pools, cedar pavilions, and native gardens built on fixed-price schedules across Austin, Sydney, and Perth."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Brand Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text-group">
+            <span class="brand-title" data-bind="brand.shortMark">SOLATERRA</span>
+            <span class="brand-license" data-bind="brand.licenseNumber">LIC. #LSC-209481</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#transform">Before &rarr; After</a>
+          <a href="#projects">Outdoor Works</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Site Measure</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="tel:+15128402910"
+            class="header-phone"
+            data-phone-only
+            data-bind-tel="contact.phone"
+            aria-label="Call our team directly"
+          >
+            <svg class="phone-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="header-phone-num" data-bind="contact.phone">+1 (512) 840-2910</span>
+            <span class="header-phone-short">Call</span>
+          </a>
+          <a href="#contact" class="btn btn-primary btn-sm header-cta" data-bind="contact.ctaLabel">
+            Book Free Site Measure
+          </a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-top">
+        <span class="brand-title" data-bind="brand.shortMark">SOLATERRA</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="#transform" class="drawer-link">Before &rarr; After</a>
+        <a href="#projects" class="drawer-link">Outdoor Works</a>
+        <a href="#process" class="drawer-link">Process</a>
+        <a href="#contact" class="drawer-link">Site Measure</a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <span data-bind="brand.licenseNumber">LIC. #LSC-209481</span>
+        <a href="tel:+15128402910" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">+1 (512) 840-2910</a>
+        <a href="mailto:estimates@solaterra-demo.com" data-bind="contact.email" data-bind-href="mailto:estimates@solaterra-demo.com">
+          estimates@solaterra-demo.com
+        </a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- HERO: Sunlit Architectural Landscape Panorama -->
+      <section class="hero" aria-label="Outdoor Studio Overview">
+        <div class="container">
+          <div class="hero-masthead">
+            <div class="hero-title-col">
+              <div class="hero-meta-strip">
+                <span data-bind="brand.estYear">EST. 2012</span>
+                <span class="meta-sep" aria-hidden="true">/</span>
+                <span data-bind="contact.cityLine">Austin TX · Design &amp; Build Outdoor Living</span>
+              </div>
+              <h1 class="hero-headline">
+                <span data-bind="hero.headlineTop">Outdoor spaces</span>
+                <span class="hero-headline-line2" data-bind="hero.headlineBottom">built like architecture.</span>
+              </h1>
+            </div>
+
+            <div class="hero-intro-col">
+              <p class="hero-lead-copy" data-bind="hero.leadCopy">
+                Honed limestone terraces, custom concrete pools, and cedar dining pavilions engineered for year-round outdoor living—delivered by one licensed crew on a fixed-price contract.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#contact" class="btn btn-primary" data-bind="contact.ctaLabel">
+                  Book Free Site Measure
+                </a>
+                <a href="#projects" class="btn btn-ghost" data-bind="contact.secondaryCtaLabel">
+                  View Outdoor Works
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-panorama">
+            <img
+              src="./assets/hero-courtyard.jpg"
+              alt="Golden-hour honed limestone pool courtyard with western red cedar pergola dining area, built-in stone outdoor kitchen, and mature olive tree"
+              class="hero-panorama-img"
+              data-bind-src="hero.image"
+              data-bind-alt="hero.imageAlt"
+            />
+            <figcaption class="hero-panorama-bar">
+              <span class="hero-panorama-tag" data-bind="hero.noteTag">PATIOS · POOLS · OUTDOOR KITCHENS</span>
+              <span class="hero-panorama-region" data-bind="brand.regionTag">AUSTIN · SYDNEY · PERTH</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- CREDENTIALS LEDGER -->
+      <section class="proof-strip" aria-label="Outdoor Builder Credentials">
+        <div class="container">
+          <div class="proof-grid" id="statsGrid">
+            <article class="proof-item">
+              <div class="proof-value">12+</div>
+              <div class="proof-label">Years Licensed</div>
+              <div class="proof-detail">Structural landscaping, stone &amp; pools</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">4.9&#9733;</div>
+              <div class="proof-label">Google Rating</div>
+              <div class="proof-detail">Verified homeowner project reviews</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">100%</div>
+              <div class="proof-label">Fixed-Price Quote</div>
+              <div class="proof-detail">Zero surprise excavation variations</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">7 Yr</div>
+              <div class="proof-label">Structural Warranty</div>
+              <div class="proof-detail">Paving, retaining walls, drainage &amp; shells</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEFORE & AFTER ARCHITECTURAL COMPARISON (Side-by-Side + Tabbed Focus, Zero Split Slider) -->
+      <section class="transform-section" id="transform">
+        <div class="container">
+          <div class="transform-header">
+            <div>
+              <div class="section-eyebrow" data-bind="transformShowcase.eyebrow">
+                BEFORE &amp; AFTER SITE COMPARISON
+              </div>
+              <h2 class="section-title" data-bind="transformShowcase.heading">
+                From raw excavation to a finished limestone courtyard.
+              </h2>
+            </div>
+            <div class="transform-header-right">
+              <p class="transform-subcopy" data-bind="transformShowcase.subcopy">
+                Inspect the exact same yard angle side-by-side—or switch between full-width views—to compare compacted gravel base and pool layout stakes against the finished limestone deck, steel pergola, and lap pool.
+              </p>
+              <div class="compare-tabs" id="compareTabs" role="tablist" aria-label="Before and after view mode">
+                <button type="button" class="compare-tab is-active" data-compare-mode="both" role="tab" aria-selected="true">
+                  Side-by-Side
+                </button>
+                <button type="button" class="compare-tab" data-compare-mode="before" role="tab" aria-selected="false">
+                  Before
+                </button>
+                <button type="button" class="compare-tab" data-compare-mode="after" role="tab" aria-selected="false">
+                  After
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="compare-gallery" id="compareGallery" data-mode="both">
+            <figure class="compare-frame compare-frame-before">
+              <div class="compare-media">
+                <img
+                  src="./assets/before-site.jpg"
+                  alt="Raw excavated backyard with compacted gravel base and pool excavation layout stakes"
+                  data-bind-src="transformShowcase.leftImage"
+                />
+              </div>
+              <figcaption class="compare-caption">
+                <span class="compare-badge" data-bind="transformShowcase.leftLabel">BEFORE · RAW SITE</span>
+                <span class="compare-spec" data-bind="transformShowcase.leftSpec">
+                  01 / EXCAVATION, COMPACTED BASE &amp; POOL STAKES
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure class="compare-frame compare-frame-after">
+              <div class="compare-media">
+                <img
+                  src="./assets/after-patio.jpg"
+                  alt="Completed honed limestone terrace, matte-black steel pergola, evergreen hedge, and rectangular lap pool"
+                  data-bind-src="transformShowcase.rightImage"
+                />
+              </div>
+              <figcaption class="compare-caption">
+                <span class="compare-badge compare-badge-after" data-bind="transformShowcase.rightLabel">AFTER · COMPLETED</span>
+                <span class="compare-spec" data-bind="transformShowcase.rightSpec">
+                  02 / HONED LIMESTONE DECK, PERGOLA &amp; LAP POOL
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SELECTED OUTDOOR WORKS (Editorial Monograph Gallery) -->
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SELECTED OUTDOOR WORKS</div>
+              <h2 class="section-title" data-bind="sections.projectsHeading">Stone, water &amp; shade built to last.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.projectsNote">
+              Every yard is excavated, drained, paved, and planted by our own licensed crew—never handed off to unknown subcontractors.
+            </p>
+          </div>
+
+          <div id="projectsContainer">
+            <!-- Feature Monograph: Wide Panorama + 2-Column Architectural Spec Bar -->
+            <article class="project-monograph">
+              <div class="project-media project-media-wide">
+                <img src="./assets/hero-courtyard.jpg" alt="Barton Creek Limestone Pool Courtyard" />
+              </div>
+              <div class="project-monograph-body">
+                <div>
+                  <div class="project-tag">POOL &amp; STONE TERRACE · Austin, TX</div>
+                  <h3 class="project-title">Barton Creek Limestone Pool Courtyard</h3>
+                  <div class="project-metrics">320 SQM YARD · 9 WEEKS · FIXED-PRICE</div>
+                  <p class="project-summary">
+                    Full backyard re-grade anchored by a flush-edge concrete lap pool, large-format honed limestone deck, western red cedar dining pergola, and built-in stone BBQ kitchen.
+                  </p>
+                </div>
+                <div class="project-monograph-specs">
+                  <ul class="project-specs-mini">
+                    <li>Paving: 30mm honed limestone slabs over reinforced concrete sub-base</li>
+                    <li>Pavilion: Clear-span western red cedar louvered pergola with stone BBQ island</li>
+                    <li>Pool &amp; Drainage: Deep-toned quartz lap pool with concealed stainless slot drains</li>
+                  </ul>
+                  <button type="button" class="btn btn-ghost btn-sm" data-project-id="limestone-pool-terrace">
+                    Inspect Site Specs
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Asymmetric 60 / 40 Secondary Pair -->
+            <div class="projects-asymmetric">
+              <article class="project-card project-card-primary">
+                <div class="project-media">
+                  <img src="./assets/project-pool.jpg" alt="Paddington Cedar Pavilion &amp; Sunken Firepit" />
+                </div>
+                <div class="project-tag">PAVILION, FIREPIT &amp; RETAINING · Sydney, NSW</div>
+                <h3 class="project-title">Paddington Cedar Pavilion &amp; Sunken Firepit</h3>
+                <div class="project-metrics">240 SQM SLOPE · 7 WEEKS · FIXED-PRICE</div>
+                <p class="project-summary">
+                  Stepped coastal slope transformed with dry-stack natural stone retaining walls, a cantilevered cedar kitchen pavilion, LED-lit limestone stairs, and a sunken concrete firepit lounge.
+                </p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="cedar-pavilion-patio">
+                  Inspect Site Specs
+                </button>
+              </article>
+
+              <article class="project-card project-card-secondary">
+                <div class="project-media">
+                  <img src="./assets/after-patio.jpg" alt="Westlake Pergola &amp; Privacy Pool Courtyard" />
+                </div>
+                <div class="project-tag">BACKYARD TRANSFORMATION · Austin, TX</div>
+                <h3 class="project-title">Westlake Pergola &amp; Privacy Pool Courtyard</h3>
+                <div class="project-metrics">190 SQM YARD · 6 WEEKS · FIXED-PRICE</div>
+                <p class="project-summary">
+                  Complete blank-slate backyard conversion pairing a matte-black architectural steel and cedar lounge pergola with a flush rectangular pool and evergreen privacy screening.
+                </p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="courtyard-lap-pool">
+                  Inspect Site Specs
+                </button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-STEP OPEN TIMELINE PROCESS -->
+      <section class="process-section" id="process">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">FIXED-PRICE EXECUTION</div>
+              <h2 class="section-title" data-bind="sections.processHeading">Three steps from site measure to first evening outdoors.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.processNote">
+              Clear drainage engineering, itemized material allowances, and one accountable owner on site from day one.
+            </p>
+          </div>
+
+          <div class="process-timeline" id="processGrid">
+            <article class="process-step">
+              <div class="process-index">
+                <span class="process-num">01</span>
+                <span class="process-tag">SITE MEASURE</span>
+              </div>
+              <h3 class="process-title">On-Site Walkthrough &amp; Written Quote</h3>
+              <p class="process-body">
+                We measure levels, drainage falls, and sun orientation on site—then deliver an itemized fixed-price scope within 5 business days.
+              </p>
+            </article>
+            <article class="process-step">
+              <div class="process-index">
+                <span class="process-num">02</span>
+                <span class="process-tag">SINGLE-CREW BUILD</span>
+              </div>
+              <h3 class="process-title">Excavation, Stonework &amp; Planting</h3>
+              <p class="process-body">
+                One licensed crew executes earthworks, retaining, paving, lighting, and mature planting with tidy end-of-day sweeps.
+              </p>
+            </article>
+            <article class="process-step">
+              <div class="process-index">
+                <span class="process-num">03</span>
+                <span class="process-tag">HANDOVER</span>
+              </div>
+              <h3 class="process-title">Evening Lighting Check &amp; 7-Year Backing</h3>
+              <p class="process-body">
+                Final walkthrough at dusk, irrigation scheduling, stone care notes, and a written 7-year structural workmanship warranty.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ENDORSEMENTS & CLOSING SITE-MEASURE BAND -->
+      <section class="closing-section" id="contact">
+        <div class="container closing-grid">
+          <div>
+            <div class="section-eyebrow" data-bind="sections.contactEyebrow">BOOK YOUR SITE MEASURE</div>
+            <h2 class="section-title" data-bind="sections.contactHeading">
+              One licensed crew from excavation to evening lighting.
+            </h2>
+
+            <div class="endorsement-list" id="endorsementList">
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">
+                  &ldquo;They turned a bare clay backyard into the room our family uses every evening. The fixed quote held to the dollar and the limestone joints are dead straight.&rdquo;
+                </p>
+                <footer class="endorsement-meta">
+                  Daniel &amp; Rachel M. · Homeowners · Barton Creek Pool Courtyard
+                </footer>
+              </blockquote>
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">
+                  &ldquo;Cleanest crew we have ever hired—zero subcontractor handoffs, daily progress notes, and finished four days ahead of our family dinner.&rdquo;
+                </p>
+                <footer class="endorsement-meta">
+                  Greg Thornton · Homeowner · Cedar Pavilion &amp; Firepit
+                </footer>
+              </blockquote>
+            </div>
+
+            <div class="closing-direct-line" data-phone-only>
+              <span class="closing-direct-label">PREFER TO TALK FIRST?</span>
+              <a href="tel:+15128402910" class="closing-direct-phone" data-bind="contact.phone" data-bind-tel="contact.phone">
+                +1 (512) 840-2910
+              </a>
+            </div>
+          </div>
+
+          <div class="consult-panel">
+            <h3 class="consult-panel-title" data-bind="form.title">Request a Free On-Site Measure</h3>
+            <p class="consult-panel-sub" data-bind="form.subtitle">
+              Pick your primary scope and suburb. Our lead builder replies directly within 1 business day.
+            </p>
+            <form id="consultForm">
+              <div class="scope-pills" id="scopePills" role="group" aria-label="Select Outdoor Scope">
+                <button type="button" class="scope-pill is-active" data-scope="Full Backyard & Patio">
+                  Full Backyard &amp; Patio
+                </button>
+                <button type="button" class="scope-pill" data-scope="Custom Pool & Deck">
+                  Custom Pool &amp; Deck
+                </button>
+                <button type="button" class="scope-pill" data-scope="Outdoor Kitchen & Pergola">
+                  Outdoor Kitchen &amp; Pergola
+                </button>
+                <button type="button" class="scope-pill" data-scope="Retaining & Drainage">
+                  Retaining &amp; Drainage
+                </button>
+              </div>
+              <input type="hidden" id="leadScope" name="scope" value="Full Backyard & Patio" />
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="leadName">Full Name</label>
+                  <input id="leadName" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadContact">Phone or Email</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="Best number or email" required />
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadSuburb">Suburb / ZIP Code</label>
+                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Suburb or ZIP code" required />
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadNotes">Yard Size &amp; Goals (Optional)</label>
+                  <textarea
+                    id="leadNotes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Tell us briefly about your yard, slope, pool or paving goals, and target season."
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-inverse" data-bind="contact.ctaLabel">
+                  Book Free Site Measure
+                </button>
+                <span class="form-note" data-bind="form.note">Direct owner reply · Written fixed quote</span>
+              </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span data-bind="brand.name">Solaterra Outdoor Architecture</span> ·
+          <span data-bind="brand.licenseNumber">LIC. #LSC-209481</span> ·
+          &copy; <span id="copyrightYear">2026</span>
+        </div>
+        <div class="footer-links">
+          <span data-bind="contact.address">Suite 2, 410 Botanical Way</span>
+          <a href="tel:+15128402910" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">+1 (512) 840-2910</a>
+          <a href="mailto:estimates@solaterra-demo.com" data-bind="contact.email" data-bind-href="mailto:estimates@solaterra-demo.com">
+            estimates@solaterra-demo.com
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Technical Site Specification Modal -->
+    <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="spec-modal-card">
+        <button type="button" class="spec-modal-close" id="modalClose" aria-label="Close site specification">
+          &times;
+        </button>
+        <div class="project-tag" id="modalTag">SITE SPECIFICATION</div>
+        <h3 class="project-title" id="modalTitle">Project Title</h3>
+        <div class="project-metrics" id="modalMetrics"></div>
+        <p class="project-summary" id="modalSummary"></p>
+        <ul class="project-specs-mini" id="modalSpecs"></ul>
+        <a href="#contact" class="btn btn-primary" id="modalCta">Request a Similar Build</a>
+      </div>
+    </div>
+
+    <script src="./site-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
