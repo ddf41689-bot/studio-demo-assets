@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landscape By Design | Garden Design &amp; Paving in Perth</title>
+    <meta
+      name="description"
+      content="Landscape By Design creates Perth gardens, paved courtyards and outdoor living areas, with planting and materials suited to the property."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Landscape By Design home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text-group">
+            <span class="brand-title" data-bind="brand.shortMark">LANDSCAPE</span>
+            <span class="brand-license" data-bind="brand.licenseNumber">GARDEN DESIGN &amp; PAVING</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#transform">Site &amp; Finishes</a>
+          <a href="#projects">Garden Services</a>
+          <a href="#process">Our Process</a>
+          <a href="#contact">Consultation</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="tel:0863777600"
+            class="header-phone"
+            data-phone-only
+            data-bind-tel="contact.phone"
+            aria-label="Call 08 6377 7600"
+          >
+            <svg class="phone-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="header-phone-num" data-bind="contact.phone">08 6377 7600</span>
+            <span class="header-phone-short">Call</span>
+          </a>
+          <a href="#contact" class="btn btn-primary btn-sm header-cta" data-bind="contact.ctaLabel">Discuss Your Garden</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-top">
+        <span class="brand-title" data-bind="brand.shortMark">LANDSCAPE</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="#transform" class="drawer-link">Site &amp; Finishes</a>
+        <a href="#projects" class="drawer-link">Garden Services</a>
+        <a href="#process" class="drawer-link">Our Process</a>
+        <a href="#contact" class="drawer-link">Consultation</a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <span data-bind="brand.licenseNumber">GARDEN DESIGN &amp; PAVING</span>
+        <a href="tel:0863777600" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">08 6377 7600</a>
+        <a href="mailto:admin@landscapebydesign.com.au" data-bind="contact.email" data-bind-href="mailto:admin@landscapebydesign.com.au">admin@landscapebydesign.com.au</a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- HERO: Sunlit Architectural Landscape Panorama -->
+      <section class="hero" aria-label="Outdoor Studio Overview">
+        <div class="container">
+          <div class="hero-masthead">
+            <div class="hero-title-col">
+              <div class="hero-meta-strip">
+                <span data-bind="brand.estYear">PERTH, WA</span>
+                <span class="meta-sep" aria-hidden="true">/</span>
+                <span data-bind="contact.cityLine">Perth, WA · 08 6377 7600</span>
+              </div>
+              <h1 class="hero-headline">
+                <span data-bind="hero.headlineTop">Perth gardens</span>
+                <span class="hero-headline-line2" data-bind="hero.headlineBottom">made for outdoor living.</span>
+              </h1>
+            </div>
+
+            <div class="hero-intro-col">
+              <p class="hero-lead-copy" data-bind="hero.leadCopy">Landscape By Design plans and builds Perth gardens, from compact planted courtyards to stone terraces and outdoor living areas.</p>
+              <div class="hero-cta-row">
+                <a href="#contact" class="btn btn-primary" data-bind="contact.ctaLabel">Discuss Your Garden</a>
+                <a href="#projects" class="btn btn-ghost" data-bind="contact.secondaryCtaLabel">Explore Garden Services</a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-panorama">
+            <img
+              src="./assets/hero-courtyard.jpg"
+              alt="Design reference for a landscaped courtyard with stone paving, planting and a sheltered terrace"
+              class="hero-panorama-img"
+              data-bind-src="hero.image"
+              data-bind-alt="hero.imageAlt"
+            />
+            <figcaption class="hero-panorama-bar">
+              <span class="hero-panorama-tag" data-bind="hero.noteTag">LANDSCAPE DESIGN · PLANTING · PAVING</span>
+              <span class="hero-panorama-region" data-bind="brand.regionTag">PERTH · WESTERN AUSTRALIA</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- CREDENTIALS LEDGER -->
+      <section class="proof-strip" aria-label="Garden services and local experience">
+        <div class="container">
+          <div class="proof-grid" id="statsGrid">
+            <article class="proof-item">
+              <div class="proof-value">Design</div>
+              <div class="proof-label">Garden Layout</div>
+              <div class="proof-detail">Plan paths, views and usable outdoor space</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Paving</div>
+              <div class="proof-label">Courtyards &amp; Paths</div>
+              <div class="proof-detail">Set out levels, falls and surface finishes</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Plants</div>
+              <div class="proof-label">Site-Suited Planting</div>
+              <div class="proof-detail">Select for sun, wind and watering needs</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Perth</div>
+              <div class="proof-label">Garden Consultations</div>
+              <div class="proof-detail">Start with your suburb and site priorities</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEFORE & AFTER ARCHITECTURAL COMPARISON (Side-by-Side + Tabbed Focus, Zero Split Slider) -->
+      <section class="transform-section" id="transform">
+        <div class="container">
+          <div class="transform-header">
+            <div>
+              <div class="section-eyebrow" data-bind="transformShowcase.eyebrow">SITE PREPARATION &amp; FINISHES</div>
+              <h2 class="section-title" data-bind="transformShowcase.heading">What goes beneath a finished terrace?</h2>
+            </div>
+            <div class="transform-header-right">
+              <p class="transform-subcopy" data-bind="transformShowcase.subcopy">Compare two design references. One shows the site preparation that comes before laying paving, and the other shows how paving, planting and shade can work together.</p>
+              <div class="compare-tabs" id="compareTabs" role="tablist" aria-label="Site preparation and finish views">
+                <button type="button" class="compare-tab is-active" data-compare-mode="both" role="tab" aria-selected="true">
+                  Side-by-Side
+                </button>
+                <button type="button" class="compare-tab" data-compare-mode="before" role="tab" aria-selected="false">Site Preparation</button>
+                <button type="button" class="compare-tab" data-compare-mode="after" role="tab" aria-selected="false">Finished Terrace</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="compare-gallery" id="compareGallery" data-mode="both">
+            <figure class="compare-frame compare-frame-before">
+              <div class="compare-media">
+                <img
+                  src="./assets/before-site.jpg"
+                  alt="Design reference showing an excavated outdoor area with gravel and set-out stakes"
+                  data-bind-src="transformShowcase.leftImage"
+                />
+              </div>
+              <figcaption class="compare-caption">
+                <span class="compare-badge" data-bind="transformShowcase.leftLabel">SITE PREPARATION</span>
+                <span class="compare-spec" data-bind="transformShowcase.leftSpec">SET-OUT · BASE PREPARATION · LEVELS</span>
+              </figcaption>
+            </figure>
+
+            <figure class="compare-frame compare-frame-after">
+              <div class="compare-media">
+                <img
+                  src="./assets/after-patio.jpg"
+                  alt="Design reference showing light stone paving, a hedge and a shaded terrace beside a pool"
+                  data-bind-src="transformShowcase.rightImage"
+                />
+              </div>
+              <figcaption class="compare-caption">
+                <span class="compare-badge compare-badge-after" data-bind="transformShowcase.rightLabel">FINISHED TERRACE</span>
+                <span class="compare-spec" data-bind="transformShowcase.rightSpec">STONE PAVING · PLANTING · SHADE</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SELECTED OUTDOOR WORKS (Editorial Monograph Gallery) -->
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SERVICES &amp; DESIGN DIRECTIONS</div>
+              <h2 class="section-title" data-bind="sections.projectsHeading">Plan the garden around how you’ll use it.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.projectsNote">Explore design directions for a Perth garden. The images show approaches to planting, paving and outdoor living.</p>
+          </div>
+
+          <div id="projectsContainer">
+            <article class="project-monograph">
+              <div class="project-media project-media-wide"><img src="./assets/hero-courtyard.jpg" alt="Design reference for a planted courtyard and paved outdoor living spaces" /></div>
+              <div class="project-monograph-body">
+                <div>
+                  <div class="project-tag">LANDSCAPE DESIGN SERVICE · Perth, WA</div>
+                  <h3 class="project-title">Garden design for Perth homes</h3>
+                  <div class="project-metrics">GARDEN LAYOUT · SHADE · PLANTING</div>
+                  <p class="project-summary">Plan outdoor rooms, paths and planting around how the site is used, from the route to the front door to a shaded spot to sit in summer.</p>
+                </div>
+                <div class="project-monograph-specs">
+                  <ul class="project-specs-mini"><li>Map afternoon sun, shade and wind before placing seating areas.</li><li>Review soil and summer water needs before choosing plants.</li><li>Set paths around the routes you use each day.</li></ul>
+                  <button type="button" class="btn btn-ghost btn-sm" data-project-id="perth-landscape-design">View Service Details</button>
+                </div>
+              </div>
+            </article>
+            <div class="projects-asymmetric">
+              <article class="project-card project-card-primary">
+                <div class="project-media"><img src="./assets/after-patio.jpg" alt="Design reference for a paved outdoor terrace with a dark pergola and planting" /></div>
+                <div class="project-tag">PAVING SERVICE · Perth, WA</div>
+                <h3 class="project-title">Stone paving, terraces and paths</h3>
+                <div class="project-metrics">PAVER SELECTION · DRAINAGE · EDGE RESTRAINT</div>
+                <p class="project-summary">Choose outdoor surfaces for the way you intend to use them, from a narrow side path to an entertaining terrace or pool surround.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="perth-paving-courtyards">View Service Details</button>
+              </article>
+              <article class="project-card project-card-secondary">
+                <div class="project-media"><img src="./assets/project-pool.jpg" alt="Design reference for a modern outdoor setting with paving and planting beside water" /></div>
+                <div class="project-tag">LANDSCAPE CONSTRUCTION SERVICE · Perth, WA</div>
+                <h3 class="project-title">Outdoor living with planting and shade</h3>
+                <div class="project-metrics">PLANTED EDGES · PRIVACY · OUTDOOR SEATING</div>
+                <p class="project-summary">Define a sheltered place to sit outdoors, with planted edges and paths that connect it back to the home.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="perth-outdoor-living">View Service Details</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-STEP OPEN TIMELINE PROCESS -->
+      <section class="process-section" id="process">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">HOW WE WORK</div>
+              <h2 class="section-title" data-bind="sections.processHeading">Start with the ground, finish with the planting.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.processNote">Resolve drainage, access and ground levels before deciding how the finished spaces will connect.</p>
+          </div>
+
+          <div class="process-timeline" id="processGrid">
+            <article class="process-step">
+              <div class="process-index">
+                <span class="process-num">01</span>
+                <span class="process-tag">SITE REVIEW</span>
+              </div>
+              <h3 class="process-title">Map access, sun and levels</h3>
+              <p class="process-body">Share where you want to sit, walk or entertain, then consider the drainage, levels and access those areas need.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-index">
+                <span class="process-num">02</span>
+                <span class="process-tag">GARDEN DESIGN</span>
+              </div>
+              <h3 class="process-title">Make a plan for surfaces and plants</h3>
+              <p class="process-body">Work through pathways, paving, shade and planting before ordering materials or starting excavation.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-index">
+                <span class="process-num">03</span>
+                <span class="process-tag">INSTALLATION</span>
+              </div>
+              <h3 class="process-title">Prepare the site and finish the garden</h3>
+              <p class="process-body">Set out paving and drainage before the finishing work, then review watering and care for the new planting.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ENDORSEMENTS & CLOSING SITE-MEASURE BAND -->
+      <section class="closing-section" id="contact">
+        <div class="container closing-grid">
+          <div>
+            <div class="section-eyebrow" data-bind="sections.contactEyebrow">PROJECT CONSULTATION</div>
+            <h2 class="section-title" data-bind="sections.contactHeading">What would you like to do with your outdoor space?</h2>
+
+            <div class="endorsement-list" id="endorsementList">
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Set paving falls before laying stone, compact the base in suitable layers and use edge restraints where required to keep the paved area stable.</p>
+                <footer class="endorsement-meta">Landscape construction standard · Landscape By Design</footer>
+              </blockquote>
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Before launch, this section will be updated with verified Google reviews for Landscape By Design.</p>
+                <footer class="endorsement-meta">Google Reviews · Client feedback</footer>
+              </blockquote>
+            </div>
+
+            <div class="closing-direct-line" data-phone-only>
+              <span class="closing-direct-label">PREFER TO TALK FIRST?</span>
+              <a href="tel:0863777600" class="closing-direct-phone" data-bind="contact.phone" data-bind-tel="contact.phone">08 6377 7600</a>
+            </div>
+          </div>
+
+          <div class="consult-panel">
+            <h3 class="consult-panel-title" data-bind="form.title">Discuss a Perth Garden or Paving Project</h3>
+            <p class="consult-panel-sub" data-bind="form.subtitle">Select the outdoor work you’re considering and share a little about your Perth property.</p>
+            <form id="consultForm" method="dialog">
+              <div class="scope-pills" id="scopePills" role="group" aria-label="Select Outdoor Scope">
+                <button type="button" class="scope-pill is-active" data-scope="Garden design">Garden design</button>
+                <button type="button" class="scope-pill" data-scope="Paving and courtyards">Paving and courtyards</button>
+                <button type="button" class="scope-pill" data-scope="Landscape construction">Landscape construction</button>
+                <button type="button" class="scope-pill" data-scope="Planting and outdoor living">Planting and outdoor living</button>
+              </div>
+              <input type="hidden" id="leadScope" name="scope" value="Garden design" />
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="leadName">Full Name</label>
+                  <input id="leadName" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadContact">Phone or Email</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="Best number or email" required />
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadSuburb">Suburb / postcode</label>
+                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Nedlands WA 6009" required />
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadNotes">Garden Details (Optional)</label>
+                  <textarea
+                    id="leadNotes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Tell us about your site levels, access, existing garden and how you want to use the space."
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-inverse" data-bind="contact.ctaLabel">Discuss Your Garden</button>
+                <span class="form-note" data-bind="form.note">Preview form · Use the email link to get in touch</span>
+              </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span data-bind="brand.name">Landscape By Design</span> ·
+          <span data-bind="brand.licenseNumber">GARDEN DESIGN &amp; PAVING</span> ·
+          &copy; <span id="copyrightYear">2026</span>
+        </div>
+        <div class="footer-links">
+          <span data-bind="contact.address">Perth, WA</span>
+          <a href="tel:0863777600" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">08 6377 7600</a>
+          <a href="mailto:admin@landscapebydesign.com.au" data-bind="contact.email" data-bind-href="mailto:admin@landscapebydesign.com.au">admin@landscapebydesign.com.au</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Technical Site Specification Modal -->
+    <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="spec-modal-card">
+        <button type="button" class="spec-modal-close" id="modalClose" aria-label="Close service details">
+          &times;
+        </button>
+        <div class="project-tag" id="modalTag">GARDEN SERVICE</div>
+        <h3 class="project-title" id="modalTitle">Service details</h3>
+        <div class="project-metrics" id="modalMetrics"></div>
+        <p class="project-summary" id="modalSummary"></p>
+        <ul class="project-specs-mini" id="modalSpecs"></ul>
+        <a href="#contact" class="btn btn-primary" id="modalCta">Discuss Your Garden</a>
+      </div>
+    </div>
+
+    <script src="./site-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Steve Snider, Inc. | Luxury Home Remodeling in Dallas &amp; Park Cities</title>
+    <meta
+      name="description"
+      content="Founded in 1960, Steve Snider, Inc. remodels and expands luxury homes and condominiums in Dallas and the Park Cities, including kitchens and primary baths."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Steve Snider, Inc. home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text-group">
+            <span class="brand-title" data-bind="brand.shortMark">STEVESNID</span>
+            <span class="brand-license" data-bind="brand.licenseNumber">DALLAS REMODELING SINCE 1960</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#projects">Services</a>
+          <a href="#process">Our Process</a>
+          <a href="#contact">Consultation</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="tel:2143693515"
+            class="header-phone"
+            data-phone-only
+            data-bind-tel="contact.phone"
+            aria-label="Call 214-369-3515"
+          >
+            <svg class="phone-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="header-phone-num" data-bind="contact.phone">214-369-3515</span>
+            <span class="header-phone-short">Call</span>
+          </a>
+          <a href="#contact" class="btn btn-primary btn-sm header-cta" data-bind="contact.ctaLabel">Request a Consultation</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-top">
+        <span class="brand-title" data-bind="brand.shortMark">STEVESNID</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="#projects" class="drawer-link">Services</a>
+        <a href="#process" class="drawer-link">Our Process</a>
+        <a href="#contact" class="drawer-link">Consultation</a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <span data-bind="brand.licenseNumber">DALLAS REMODELING SINCE 1960</span>
+        <a href="tel:2143693515" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">214-369-3515</a>
+        <a href="mailto:info@stevesniderinc.com" data-bind="contact.email" data-bind-href="mailto:info@stevesniderinc.com">info@stevesniderinc.com</a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- HERO: Full-Bleed Architectural Photography + High-Conversion Left Column -->
+      <section class="hero" aria-label="Company Overview">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="./assets/split-finished-living.jpg"
+            alt="Design reference for a light-filled living room with custom woodwork"
+            class="hero-bg-img"
+            data-bind-src="hero.image"
+            data-bind-alt="hero.imageAlt"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-meta-line">
+              <span data-bind="brand.estYear">EST. 1960</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span data-bind="brand.seriesTag">LUXURY REMODELING · HOME ADDITIONS</span>
+            </div>
+
+            <h1 class="hero-headline" id="heroHeadline" data-bind="hero.headline">Steve Snider, Inc.</h1>
+
+            <p class="hero-lead" data-bind="hero.leadCopy">Luxury remodeling for homes and condominiums in Dallas and the Park Cities. Founded in 1960, with work featured in D Home and Veranda.</p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-light" data-bind="contact.ctaLabel">Request a Consultation</a>
+              <a href="#projects" class="btn btn-outline-light" data-bind="contact.secondaryCtaLabel">Explore Remodeling</a>
+            </div>
+          </div>
+
+          <div class="hero-footer-strip">
+            <div class="hero-scope-note" data-bind="hero.noteTag">HOME ADDITIONS · CONDO REMODELS · KITCHENS &amp; BATHS</div>
+            <div class="hero-region-note" data-bind="contact.cityLine">Dallas, TX 75205 · 214-369-3515</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MINIMALIST TRUST CREDENTIALS BAR -->
+      <section class="proof-strip" aria-label="Services and local experience">
+        <div class="container">
+          <div class="proof-grid" id="statsGrid">
+            <article class="proof-item">
+              <div class="proof-value">1960</div>
+              <div class="proof-label">Established</div>
+              <div class="proof-detail">Dallas residential remodeling</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Dallas</div>
+              <div class="proof-label">Park Cities</div>
+              <div class="proof-detail">Remodels and additions in established neighborhoods</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">D Home</div>
+              <div class="proof-label">Featured Work</div>
+              <div class="proof-detail">Among the publications featuring the firm</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Veranda</div>
+              <div class="proof-label">Featured Work</div>
+              <div class="proof-detail">National coverage of the firm's work</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ASYMMETRIC EDITORIAL PORTFOLIO / CORE SERVICES -->
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SERVICES &amp; DESIGN DIRECTIONS</div>
+              <h2 class="section-title" data-bind="sections.projectsHeading">Remodel around the details worth keeping.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.projectsNote">Explore remodeling possibilities in Dallas and the Park Cities. Images show possible finishes and architectural details.</p>
+          </div>
+
+          <div id="projectsContainer">
+            <article class="project-feature">
+              <div class="project-media"><img src="./assets/split-finished-living.jpg" alt="Design reference for a spacious living area with warm wood finishes and garden views" /></div>
+              <div class="project-feature-copy">
+                <div class="project-tag">RESIDENTIAL REMODELING · Dallas &amp; Park Cities, TX</div>
+                <h3 class="project-title">Whole-home remodeling and additions</h3>
+                <div class="project-metrics">STRUCTURAL OPENINGS · MILLWORK · ROOM CONNECTIONS</div>
+                <p class="project-summary">Gain space for entertaining and daily life while carrying the existing home's architectural details into the addition or new layout.</p>
+                <ul class="project-specs-mini"><li>Survey existing floor and ceiling levels before setting out the addition.</li><li>Review load paths and framing with the structural team before widening openings.</li><li>Match trim profiles and align jambs at transitions between old and new.</li></ul>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="park-cities-remodels-additions">View Service Details</button>
+              </div>
+            </article>
+            <div class="projects-grid">
+              <article class="project-card project-card-wide">
+                <div class="project-media"><img src="./assets/hero-architecture.jpg" alt="Design reference for a contemporary residence with floor-to-ceiling glazing" /></div>
+                <div class="project-tag">CONDOMINIUM REMODELING · Dallas, TX</div>
+                <h3 class="project-title">Condominium interiors and floor-plan updates</h3>
+                <div class="project-metrics">BUILDING RULES · INTERIOR LAYOUT · FINISHES</div>
+                <p class="project-summary">Rework the layout and finishes within the practical constraints of an existing Dallas condominium building.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="dallas-condo-remodels">View Service Details</button>
+              </article>
+              <article class="project-card project-card-narrow">
+                <div class="project-media"><img src="./assets/project-kitchen-bath.jpg" alt="Design reference for a kitchen with custom cabinetry and a stone island" /></div>
+                <div class="project-tag">KITCHEN &amp; BATH REMODELING · Dallas &amp; Park Cities, TX</div>
+                <h3 class="project-title">Kitchens and primary bathrooms</h3>
+                <div class="project-metrics">CUSTOM CABINETRY · STONE · LIGHTING</div>
+                <p class="project-summary">Create a kitchen around preparation, storage and entertaining, or make the primary bath easier to use and maintain.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="dallas-kitchens-primary-baths">View Service Details</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLEAN STEPPED PROCESS -->
+      <section class="process-section" id="process">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">HOW WE WORK</div>
+              <h2 class="section-title" data-bind="sections.processHeading">Plan around the home you already have.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.processNote">Review structure and mechanical systems early, especially when the work involves existing millwork or a condominium.</p>
+          </div>
+
+          <div class="process-grid" id="processGrid">
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">01</span>
+                <span class="process-kicker">WALKTHROUGH</span>
+              </div>
+              <h3 class="process-title">Review the existing home</h3>
+              <p class="process-body">Discuss what should stay, where space is needed and how the household or building operates during the work.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">02</span>
+                <span class="process-kicker">PLANNING</span>
+              </div>
+              <h3 class="process-title">Define the scope and sequence</h3>
+              <p class="process-body">Review drawings, establish which permits or building approvals apply and identify finish decisions that affect the schedule.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">03</span>
+                <span class="process-kicker">REMODELING</span>
+              </div>
+              <h3 class="process-title">Coordinate trades and finishes</h3>
+              <p class="process-body">Set out framing, mechanical work and cabinetry together so the finished details align.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">04</span>
+                <span class="process-kicker">CLOSEOUT</span>
+              </div>
+              <h3 class="process-title">Walk through the completed work</h3>
+              <p class="process-body">Review the punch list and go over operation and care for the upgraded spaces.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HIGH-CONTRAST 2-COLUMN ESTIMATE BAND -->
+      <section class="closing-section" id="contact">
+        <div class="container closing-grid">
+          <div>
+            <div class="section-eyebrow section-eyebrow-light" data-bind="sections.contactEyebrow">PROJECT CONSULTATION</div>
+            <h2 class="section-title" data-bind="sections.contactHeading">What would you like to change about your Dallas home?</h2>
+
+            <div class="endorsement-list" id="endorsementList">
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Match millwork profiles where original and new rooms meet. Before closing walls, verify that framing, wiring and plumbing leave the space the finish details require.</p>
+                <footer class="endorsement-meta">Remodeling standard · Steve Snider, Inc.</footer>
+              </blockquote>
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Before launch, this section will be updated with verified Google reviews for Steve Snider, Inc..</p>
+                <footer class="endorsement-meta">Google Reviews · Client feedback</footer>
+              </blockquote>
+            </div>
+
+            <div class="closing-direct-call" data-phone-only>
+              <span class="closing-direct-label">PREFER TO CALL DIRECTLY?</span>
+              <a href="tel:2143693515" class="closing-direct-num" data-bind="contact.phone" data-bind-tel="contact.phone">214-369-3515</a>
+            </div>
+          </div>
+
+          <div class="consult-panel">
+            <h3 class="consult-panel-title" data-bind="form.title">Request a Dallas Remodeling Consultation</h3>
+            <p class="consult-panel-sub" data-bind="form.subtitle">Share your neighborhood and tell us about the home, addition or condo you’re planning.</p>
+            <form id="consultForm" method="dialog">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="leadName">Full Name</label>
+                  <input id="leadName" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadContact">Phone or Email</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="Best number or email" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadSuburb">Neighborhood / ZIP code</label>
+                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Highland Park, TX 75205" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadScope">Project Scope</label>
+                  <select id="leadScope" name="scope">
+                    <option value="Whole-home remodel">Whole-home remodel</option>
+                    <option value="Home addition">Home addition</option>
+                    <option value="Condominium remodel">Condominium remodel</option>
+                    <option value="Kitchen and primary bath remodel">Kitchen and primary bath remodel</option>
+                  </select>
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadNotes">Project Details &amp; Timing</label>
+                  <textarea
+                    id="leadNotes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Tell us which rooms you want to change, what you’d like to keep and where you are with drawings."
+                  ></textarea>
+                </div>
+              </div>
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-light" data-bind="contact.ctaLabel">Request a Consultation</button>
+                <span class="form-note" data-bind="form.note">Preview form · Use the email link to get in touch</span>
+              </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span data-bind="brand.name">Steve Snider, Inc.</span> ·
+          <span data-bind="brand.licenseNumber">DALLAS REMODELING SINCE 1960</span> ·
+          &copy; <span id="copyrightYear">2026</span>
+        </div>
+        <div class="footer-links">
+          <span data-bind="contact.address">Dallas, TX 75205</span>
+          <a href="tel:2143693515" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">214-369-3515</a>
+          <a href="mailto:info@stevesniderinc.com" data-bind="contact.email" data-bind-href="mailto:info@stevesniderinc.com">info@stevesniderinc.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Technical Build Dossier Modal -->
+    <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="spec-modal-card">
+        <button type="button" class="spec-modal-close" id="modalClose" aria-label="Close service details">
+          &times;
+        </button>
+        <div class="project-tag" id="modalTag">SERVICE DETAILS</div>
+        <h3 class="project-title" id="modalTitle">Service details</h3>
+        <div class="project-metrics" id="modalMetrics"></div>
+        <p class="project-summary" id="modalSummary"></p>
+        <ul class="project-specs-mini" id="modalSpecs"></ul>
+        <a href="#contact" class="btn btn-primary" id="modalCta">Discuss Your Project</a>
+      </div>
+    </div>
+
+    <script src="./site-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

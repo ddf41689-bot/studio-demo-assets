@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nirvana Custom Builders | Custom Homes &amp; Structural Renovations in Perth</title>
+    <meta
+      name="description"
+      content="Nirvana Custom Builders builds custom homes and carries out major structural renovations in coastal Perth, working with your architect or building designer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Nirvana Custom Builders home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text-group">
+            <span class="brand-title" data-bind="brand.shortMark">NIRVANA</span>
+            <span class="brand-license" data-bind="brand.licenseNumber">PERTH CUSTOM BUILDER</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#projects">Services</a>
+          <a href="#process">Our Process</a>
+          <a href="#contact">Consultation</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            class="header-phone"
+            data-phone-only hidden style="display: none"
+            data-bind-tel="contact.phone"
+            aria-label="Call our team directly"
+          >
+            <svg class="phone-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="header-phone-num" data-bind="contact.phone"></span>
+            <span class="header-phone-short">Call</span>
+          </a>
+          <a href="#contact" class="btn btn-primary btn-sm header-cta" data-bind="contact.ctaLabel">Discuss Your Project</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-top">
+        <span class="brand-title" data-bind="brand.shortMark">NIRVANA</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="#projects" class="drawer-link">Services</a>
+        <a href="#process" class="drawer-link">Our Process</a>
+        <a href="#contact" class="drawer-link">Consultation</a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <span data-bind="brand.licenseNumber">PERTH CUSTOM BUILDER</span>
+        <a data-phone-only hidden style="display: none" data-bind="contact.phone" data-bind-tel="contact.phone"></a>
+        <a href="mailto:info@nirvanacustombuilders.com.au" data-bind="contact.email" data-bind-href="mailto:info@nirvanacustombuilders.com.au">info@nirvanacustombuilders.com.au</a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- HERO: Full-Bleed Architectural Photography + High-Conversion Left Column -->
+      <section class="hero" aria-label="Company Overview">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="./assets/hero-architecture.jpg"
+            alt="Design reference for a contemporary home with broad glazing and warm timber detailing"
+            class="hero-bg-img"
+            data-bind-src="hero.image"
+            data-bind-alt="hero.imageAlt"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-meta-line">
+              <span data-bind="brand.estYear">PERTH, WA</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span data-bind="brand.seriesTag">CUSTOM HOMES · STRUCTURAL RENOVATIONS</span>
+            </div>
+
+            <h1 class="hero-headline" id="heroHeadline" data-bind="hero.headline">Nirvana Custom Builders</h1>
+
+            <p class="hero-lead" data-bind="hero.leadCopy">Custom builds and major structural renovations from Cottesloe to Coogee. Bring plans from your architect or building designer, or get in touch to discuss where you are in the process.</p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-light" data-bind="contact.ctaLabel">Discuss Your Project</a>
+              <a href="#projects" class="btn btn-outline-light" data-bind="contact.secondaryCtaLabel">Explore Building Services</a>
+            </div>
+          </div>
+
+          <div class="hero-footer-strip">
+            <div class="hero-scope-note" data-bind="hero.noteTag">CUSTOM BUILDS · TIMBER FRAMING · MAJOR RENOVATIONS</div>
+            <div class="hero-region-note" data-bind="contact.cityLine">Cottesloe to Coogee, Perth, WA</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MINIMALIST TRUST CREDENTIALS BAR -->
+      <section class="proof-strip" aria-label="Services and local experience">
+        <div class="container">
+          <div class="proof-grid" id="statsGrid">
+            <article class="proof-item">
+              <div class="proof-value">New</div>
+              <div class="proof-label">Custom Builds</div>
+              <div class="proof-detail">Build from your architect’s or designer’s plans</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Frame</div>
+              <div class="proof-label">Timber Construction</div>
+              <div class="proof-detail">Coordinate framing with the approved details</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Renew</div>
+              <div class="proof-label">Major Renovations</div>
+              <div class="proof-detail">Rework layouts and the structure behind them</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Coast</div>
+              <div class="proof-label">Perth Service Area</div>
+              <div class="proof-detail">From Cottesloe to Coogee</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ASYMMETRIC EDITORIAL PORTFOLIO / CORE SERVICES -->
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SERVICES &amp; DESIGN DIRECTIONS</div>
+              <h2 class="section-title" data-bind="sections.projectsHeading">Build new or rethink the structure of your home.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.projectsNote">Explore building approaches for coastal Perth. The images show possible finishes and construction details.</p>
+          </div>
+
+          <div id="projectsContainer">
+            <article class="project-feature">
+              <div class="project-media"><img src="./assets/hero-architecture.jpg" alt="Design reference for a contemporary home with high glazing and a sheltered outdoor area" /></div>
+              <div class="project-feature-copy">
+                <div class="project-tag">BUILDING SERVICE · Cottesloe to Coogee, WA</div>
+                <h3 class="project-title">Custom homes for coastal Perth</h3>
+                <div class="project-metrics">SITE ASPECT · TIMBER FRAMING · EXTERNAL FINISHES</div>
+                <p class="project-summary">Bring your architect’s or building designer’s plans into construction with attention to coastal exposure, privacy and natural light.</p>
+                <ul class="project-specs-mini"><li>Review finished levels, site access and the ground conditions referenced in the drawings.</li><li>Confirm timber framing, bracing and tie-down details with the project team.</li><li>Check the suitability of specified fixings and external finishes for site exposure.</li></ul>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="coastal-perth-custom-builds">View Service Details</button>
+              </div>
+            </article>
+            <div class="projects-grid">
+              <article class="project-card project-card-wide">
+                <div class="project-media"><img src="./assets/split-raw-structure.jpg" alt="Design reference showing exposed framing and a structural opening under construction" /></div>
+                <div class="project-tag">RENOVATION SERVICE · Perth, WA</div>
+                <h3 class="project-title">Whole-home structural renovations</h3>
+                <div class="project-metrics">EXISTING STRUCTURE · NEW OPENINGS · FRAME CONNECTIONS</div>
+                <p class="project-summary">Open up a dated floor plan or reorganise adjoining rooms after reviewing how the existing floors, walls and roof are supported.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="perth-structural-renovations">View Service Details</button>
+              </article>
+              <article class="project-card project-card-narrow">
+                <div class="project-media"><img src="./assets/split-finished-living.jpg" alt="Design reference for a renovated living space with broad openings and timber joinery" /></div>
+                <div class="project-tag">RENOVATION SERVICE · Perth, WA</div>
+                <h3 class="project-title">Living areas within a whole-home renovation</h3>
+                <div class="project-metrics">FLOOR LEVELS · SLIDING OPENINGS · JOINERY</div>
+                <p class="project-summary">Connect renovated rooms to the rest of the house through aligned levels, clear openings and finishes that can carry between spaces.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="coastal-perth-interior-connections">View Service Details</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLEAN STEPPED PROCESS -->
+      <section class="process-section" id="process">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">HOW WE WORK</div>
+              <h2 class="section-title" data-bind="sections.processHeading">Develop the build with your design team.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.processNote">Review the drawings, site access and framing details together before setting the construction sequence.</p>
+          </div>
+
+          <div class="process-grid" id="processGrid">
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">01</span>
+                <span class="process-kicker">SITE DISCUSSION</span>
+              </div>
+              <h3 class="process-title">Review the site and your brief</h3>
+              <p class="process-body">Talk through access, constraints and where you are with drawings or approvals.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">02</span>
+                <span class="process-kicker">DRAWING REVIEW</span>
+              </div>
+              <h3 class="process-title">Coordinate with your designer</h3>
+              <p class="process-body">Review the drawings with your architect or building designer and resolve buildability questions with the project team.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">03</span>
+                <span class="process-kicker">CONSTRUCTION</span>
+              </div>
+              <h3 class="process-title">Check structure before linings</h3>
+              <p class="process-body">Coordinate framing and services, with checks on the details that will be concealed.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">04</span>
+                <span class="process-kicker">HANDOVER</span>
+              </div>
+              <h3 class="process-title">Walk through the completed build</h3>
+              <p class="process-body">Review the finish, note any outstanding details and go over care for the home.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HIGH-CONTRAST 2-COLUMN ESTIMATE BAND -->
+      <section class="closing-section" id="contact">
+        <div class="container closing-grid">
+          <div>
+            <div class="section-eyebrow section-eyebrow-light" data-bind="sections.contactEyebrow">PROJECT CONSULTATION</div>
+            <h2 class="section-title" data-bind="sections.contactHeading">Tell us about your Perth build or renovation.</h2>
+
+            <div class="endorsement-list" id="endorsementList">
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Verify connections between the existing and proposed structure against the project drawings. In timber construction, check bracing and tie-downs before fitting wall and ceiling linings.</p>
+                <footer class="endorsement-meta">Structural building standard · Nirvana Custom Builders</footer>
+              </blockquote>
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Before launch, this section will be updated with verified Google reviews for Nirvana Custom Builders.</p>
+                <footer class="endorsement-meta">Google Reviews · Client feedback</footer>
+              </blockquote>
+            </div>
+
+            <div class="closing-direct-call" data-phone-only hidden style="display: none">
+              <span class="closing-direct-label">PREFER TO CALL DIRECTLY?</span>
+              <a class="closing-direct-num" data-bind="contact.phone" data-bind-tel="contact.phone"></a>
+            </div>
+          </div>
+
+          <div class="consult-panel">
+            <h3 class="consult-panel-title" data-bind="form.title">Discuss a Coastal Perth Build or Renovation</h3>
+            <p class="consult-panel-sub" data-bind="form.subtitle">Share your suburb, the type of work and whether you have an architect or building designer involved.</p>
+            <form id="consultForm" method="dialog">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="leadName">Full Name</label>
+                  <input id="leadName" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadContact">Phone or Email</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="Best number or email" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadSuburb">Suburb / postcode</label>
+                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Cottesloe WA 6011" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadScope">Project Scope</label>
+                  <select id="leadScope" name="scope">
+                    <option value="Custom new home">Custom new home</option>
+                    <option value="Whole-home structural renovation">Whole-home structural renovation</option>
+                    <option value="Structural alterations">Structural alterations</option>
+                    <option value="Review of existing drawings">Review of existing drawings</option>
+                  </select>
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadNotes">Project Details &amp; Timing</label>
+                  <textarea
+                    id="leadNotes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Tell us what you plan to change and whether you have plans, engineering drawings or approvals."
+                  ></textarea>
+                </div>
+              </div>
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-light" data-bind="contact.ctaLabel">Discuss Your Project</button>
+                <span class="form-note" data-bind="form.note">Preview form · Use the email link to get in touch</span>
+              </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span data-bind="brand.name">Nirvana Custom Builders</span> ·
+          <span data-bind="brand.licenseNumber">PERTH CUSTOM BUILDER</span> ·
+          &copy; <span id="copyrightYear">2026</span>
+        </div>
+        <div class="footer-links">
+          <span data-bind="contact.address">Cottesloe to Coogee, Perth, WA</span>
+          <a data-phone-only hidden style="display: none" data-bind="contact.phone" data-bind-tel="contact.phone"></a>
+          <a href="mailto:info@nirvanacustombuilders.com.au" data-bind="contact.email" data-bind-href="mailto:info@nirvanacustombuilders.com.au">info@nirvanacustombuilders.com.au</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Technical Build Dossier Modal -->
+    <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="spec-modal-card">
+        <button type="button" class="spec-modal-close" id="modalClose" aria-label="Close service details">
+          &times;
+        </button>
+        <div class="project-tag" id="modalTag">SERVICE DETAILS</div>
+        <h3 class="project-title" id="modalTitle">Service details</h3>
+        <div class="project-metrics" id="modalMetrics"></div>
+        <p class="project-summary" id="modalSummary"></p>
+        <ul class="project-specs-mini" id="modalSpecs"></ul>
+        <a href="#contact" class="btn btn-primary" id="modalCta">Discuss Your Project</a>
+      </div>
+    </div>
+
+    <script src="./site-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

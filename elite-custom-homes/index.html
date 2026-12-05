@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Custom Homes | Custom Homes &amp; Extensions in Melbourne</title>
+    <meta
+      name="description"
+      content="Elite Custom Homes builds individually designed homes and delivers whole-home extensions and renovations across Melbourne’s north."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Elite Custom Homes home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text-group">
+            <span class="brand-title" data-bind="brand.shortMark">ELITEHOME</span>
+            <span class="brand-license" data-bind="brand.licenseNumber">MELBOURNE CUSTOM HOMES</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#projects">Services</a>
+          <a href="#process">Our Process</a>
+          <a href="#contact">Consultation</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="tel:1300218929"
+            class="header-phone"
+            data-phone-only
+            data-bind-tel="contact.phone"
+            aria-label="Call 1300 218 929"
+          >
+            <svg class="phone-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="header-phone-num" data-bind="contact.phone">1300 218 929</span>
+            <span class="header-phone-short">Call</span>
+          </a>
+          <a href="#contact" class="btn btn-primary btn-sm header-cta" data-bind="contact.ctaLabel">Discuss Your Project</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-top">
+        <span class="brand-title" data-bind="brand.shortMark">ELITEHOME</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="#projects" class="drawer-link">Services</a>
+        <a href="#process" class="drawer-link">Our Process</a>
+        <a href="#contact" class="drawer-link">Consultation</a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <span data-bind="brand.licenseNumber">MELBOURNE CUSTOM HOMES</span>
+        <a href="tel:1300218929" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">1300 218 929</a>
+        <a href="mailto:office@elitecustomhomes.com.au" data-bind="contact.email" data-bind-href="mailto:office@elitecustomhomes.com.au">office@elitecustomhomes.com.au</a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- HERO: Full-Bleed Architectural Photography + High-Conversion Left Column -->
+      <section class="hero" aria-label="Company Overview">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="./assets/hero-architecture.jpg"
+            alt="Design reference for a contemporary house with broad glazing and a sheltered terrace"
+            class="hero-bg-img"
+            data-bind-src="hero.image"
+            data-bind-alt="hero.imageAlt"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-meta-line">
+              <span data-bind="brand.estYear">MELBOURNE, VIC</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span data-bind="brand.seriesTag">CUSTOM HOMES · EXTENSIONS · RENOVATIONS</span>
+            </div>
+
+            <h1 class="hero-headline" id="heroHeadline" data-bind="hero.headline">Elite Custom Homes</h1>
+
+            <p class="hero-lead" data-bind="hero.leadCopy">Custom homes, extensions and full renovations in Melbourne’s north. Plan the build around the outlook, light and rooms that matter to you.</p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-light" data-bind="contact.ctaLabel">Discuss Your Project</a>
+              <a href="#projects" class="btn btn-outline-light" data-bind="contact.secondaryCtaLabel">Explore Custom Building</a>
+            </div>
+          </div>
+
+          <div class="hero-footer-strip">
+            <div class="hero-scope-note" data-bind="hero.noteTag">CUSTOM HOMES · HOME EXTENSIONS · WHOLE-HOME RENOVATIONS</div>
+            <div class="hero-region-note" data-bind="contact.cityLine">Northern Melbourne, VIC · 1300 218 929</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MINIMALIST TRUST CREDENTIALS BAR -->
+      <section class="proof-strip" aria-label="Services and local experience">
+        <div class="container">
+          <div class="proof-grid" id="statsGrid">
+            <article class="proof-item">
+              <div class="proof-value">Custom</div>
+              <div class="proof-label">New Homes</div>
+              <div class="proof-detail">Architecture and selections suited to your brief</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Extend</div>
+              <div class="proof-label">More Living Space</div>
+              <div class="proof-detail">Connect new rooms to the house you know</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Renew</div>
+              <div class="proof-label">Whole-Home Renovation</div>
+              <div class="proof-detail">Rework layouts, materials and services</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">North</div>
+              <div class="proof-label">Melbourne Focus</div>
+              <div class="proof-detail">Start with the property and its planning constraints</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ASYMMETRIC EDITORIAL PORTFOLIO / CORE SERVICES -->
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SERVICES &amp; DESIGN DIRECTIONS</div>
+              <h2 class="section-title" data-bind="sections.projectsHeading">Room for the next chapter.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.projectsNote">See design directions for a new home, a larger footprint or a fresh layout. Images show possible architectural details.</p>
+          </div>
+
+          <div id="projectsContainer">
+            <article class="project-feature">
+              <div class="project-media"><img src="./assets/hero-architecture.jpg" alt="Design reference for full-height glazing and a covered outdoor living area" /></div>
+              <div class="project-feature-copy">
+                <div class="project-tag">BUILDING SERVICE · Northern Melbourne, VIC</div>
+                <h3 class="project-title">Individually designed Melbourne homes</h3>
+                <div class="project-metrics">SITE PLANNING · GLAZING · MATERIAL SELECTION</div>
+                <p class="project-summary">Use the block’s aspect, views and privacy constraints to place living spaces and orient the home for daylight through the year.</p>
+                <ul class="project-specs-mini"><li>Check site levels and setbacks against the drawings.</li><li>Match glazing and external shade to each orientation.</li><li>Confirm slab, frame and window openings against the approved details.</li></ul>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="northern-melbourne-custom-homes">View Service Details</button>
+              </div>
+            </article>
+            <div class="projects-grid">
+              <article class="project-card project-card-wide">
+                <div class="project-media"><img src="./assets/split-finished-living.jpg" alt="Design reference for a timber-accented living area opening towards the outdoors" /></div>
+                <div class="project-tag">EXTENSION SERVICE · Northern Melbourne, VIC</div>
+                <h3 class="project-title">Extensions with a clear connection to the original home</h3>
+                <div class="project-metrics">FLOOR LEVELS · FRAME CONNECTIONS · DAYLIGHT</div>
+                <p class="project-summary">Create room for family life with a new living area, extra bedrooms or a larger kitchen that connects naturally to the existing floor plan.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="northern-melbourne-extensions">View Service Details</button>
+              </article>
+              <article class="project-card project-card-narrow">
+                <div class="project-media"><img src="./assets/project-kitchen-bath.jpg" alt="Design reference for an interior with stone benchtops and integrated joinery" /></div>
+                <div class="project-tag">RENOVATION SERVICE · Northern Melbourne, VIC</div>
+                <h3 class="project-title">Whole-home renovation with coordinated interiors</h3>
+                <div class="project-metrics">LAYOUT · JOINERY · SERVICE UPGRADES</div>
+                <p class="project-summary">Improve how living rooms, kitchens and private spaces connect, with fixtures and finishes selected as part of the larger plan.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="northern-melbourne-interiors">View Service Details</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLEAN STEPPED PROCESS -->
+      <section class="process-section" id="process">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">HOW WE WORK</div>
+              <h2 class="section-title" data-bind="sections.processHeading">Resolve the build details before work begins.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.processNote">Settle site constraints and key selections early, particularly where structure and glazing meet.</p>
+          </div>
+
+          <div class="process-grid" id="processGrid">
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">01</span>
+                <span class="process-kicker">BRIEF</span>
+              </div>
+              <h3 class="process-title">Review the site and drawings</h3>
+              <p class="process-body">Discuss your plans, the existing property and the spaces you want to prioritise.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">02</span>
+                <span class="process-kicker">DOCUMENTATION</span>
+              </div>
+              <h3 class="process-title">Confirm the building scope</h3>
+              <p class="process-body">Review structural details, selections and approval requirements before settling the construction sequence.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">03</span>
+                <span class="process-kicker">CONSTRUCTION</span>
+              </div>
+              <h3 class="process-title">Check the work at each stage</h3>
+              <p class="process-body">Use the agreed drawings to check the frame, windows and finishes as work progresses.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">04</span>
+                <span class="process-kicker">HANDOVER</span>
+              </div>
+              <h3 class="process-title">Walk through the house</h3>
+              <p class="process-body">Review finishes and fittings, note any adjustments and cover care for the materials used.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HIGH-CONTRAST 2-COLUMN ESTIMATE BAND -->
+      <section class="closing-section" id="contact">
+        <div class="container closing-grid">
+          <div>
+            <div class="section-eyebrow section-eyebrow-light" data-bind="sections.contactEyebrow">PROJECT CONSULTATION</div>
+            <h2 class="section-title" data-bind="sections.contactHeading">Talk through the plans for your Melbourne home.</h2>
+
+            <div class="endorsement-list" id="endorsementList">
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Set glazing openings from the approved dimensions and check the junctions where window frames meet cladding and flashings before the wall is closed up.</p>
+                <footer class="endorsement-meta">Building standard · Elite Custom Homes</footer>
+              </blockquote>
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Before launch, this section will be updated with verified Google reviews for Elite Custom Homes.</p>
+                <footer class="endorsement-meta">Google Reviews · Client feedback</footer>
+              </blockquote>
+            </div>
+
+            <div class="closing-direct-call" data-phone-only>
+              <span class="closing-direct-label">PREFER TO CALL DIRECTLY?</span>
+              <a href="tel:1300218929" class="closing-direct-num" data-bind="contact.phone" data-bind-tel="contact.phone">1300 218 929</a>
+            </div>
+          </div>
+
+          <div class="consult-panel">
+            <h3 class="consult-panel-title" data-bind="form.title">Discuss a Melbourne Custom Build or Extension</h3>
+            <p class="consult-panel-sub" data-bind="form.subtitle">Share your suburb and tell us what you plan to build or improve.</p>
+            <form id="consultForm" method="dialog">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="leadName">Full Name</label>
+                  <input id="leadName" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadContact">Phone or Email</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="Best number or email" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadSuburb">Suburb / postcode</label>
+                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Essendon VIC 3040" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadScope">Project Scope</label>
+                  <select id="leadScope" name="scope">
+                    <option value="Custom home">Custom home</option>
+                    <option value="Home extension">Home extension</option>
+                    <option value="Whole-home renovation">Whole-home renovation</option>
+                    <option value="Extension and renovation">Extension and renovation</option>
+                  </select>
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadNotes">Project Details &amp; Timing</label>
+                  <textarea
+                    id="leadNotes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Tell us about the site, your drawings and which rooms or additions are most important."
+                  ></textarea>
+                </div>
+              </div>
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-light" data-bind="contact.ctaLabel">Discuss Your Project</button>
+                <span class="form-note" data-bind="form.note">Preview form · Use the email link to get in touch</span>
+              </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span data-bind="brand.name">Elite Custom Homes</span> ·
+          <span data-bind="brand.licenseNumber">MELBOURNE CUSTOM HOMES</span> ·
+          &copy; <span id="copyrightYear">2026</span>
+        </div>
+        <div class="footer-links">
+          <span data-bind="contact.address">Northern Melbourne, VIC</span>
+          <a href="tel:1300218929" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">1300 218 929</a>
+          <a href="mailto:office@elitecustomhomes.com.au" data-bind="contact.email" data-bind-href="mailto:office@elitecustomhomes.com.au">office@elitecustomhomes.com.au</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Technical Build Dossier Modal -->
+    <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="spec-modal-card">
+        <button type="button" class="spec-modal-close" id="modalClose" aria-label="Close service details">
+          &times;
+        </button>
+        <div class="project-tag" id="modalTag">SERVICE DETAILS</div>
+        <h3 class="project-title" id="modalTitle">Service details</h3>
+        <div class="project-metrics" id="modalMetrics"></div>
+        <p class="project-summary" id="modalSummary"></p>
+        <ul class="project-specs-mini" id="modalSpecs"></ul>
+        <a href="#contact" class="btn btn-primary" id="modalCta">Discuss Your Project</a>
+      </div>
+    </div>
+
+    <script src="./site-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

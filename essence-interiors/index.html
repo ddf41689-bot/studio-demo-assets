@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Essence Interiors | Kitchen &amp; Bathroom Renovations in Perth</title>
+    <meta
+      name="description"
+      content="Essence Interiors designs Perth kitchens, bathrooms and interiors, with layouts and material selections tailored to how you use your home."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Essence Interiors home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text-group">
+            <span class="brand-title" data-bind="brand.shortMark">ESSENCE</span>
+            <span class="brand-license" data-bind="brand.licenseNumber">PERTH INTERIOR DESIGN</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#projects">Services</a>
+          <a href="#process">Our Process</a>
+          <a href="#contact">Consultation</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="tel:0411348761"
+            class="header-phone"
+            data-phone-only
+            data-bind-tel="contact.phone"
+            aria-label="Call 0411 348 761"
+          >
+            <svg class="phone-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="header-phone-num" data-bind="contact.phone">0411 348 761</span>
+            <span class="header-phone-short">Call</span>
+          </a>
+          <a href="#contact" class="btn btn-primary btn-sm header-cta" data-bind="contact.ctaLabel">Book a Design Consult</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-top">
+        <span class="brand-title" data-bind="brand.shortMark">ESSENCE</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="#projects" class="drawer-link">Services</a>
+        <a href="#process" class="drawer-link">Our Process</a>
+        <a href="#contact" class="drawer-link">Consultation</a>
+      </nav>
+      <div class="mobile-drawer-meta">
+        <span data-bind="brand.licenseNumber">PERTH INTERIOR DESIGN</span>
+        <a href="tel:0411348761" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">0411 348 761</a>
+        <a href="mailto:simgil@iprimus.com.au" data-bind="contact.email" data-bind-href="mailto:simgil@iprimus.com.au">simgil@iprimus.com.au</a>
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- HERO: Full-Bleed Architectural Photography + High-Conversion Left Column -->
+      <section class="hero" aria-label="Company Overview">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="./assets/project-kitchen-bath.jpg"
+            alt="Design reference for a contemporary kitchen with a stone island and timber detailing"
+            class="hero-bg-img"
+            data-bind-src="hero.image"
+            data-bind-alt="hero.imageAlt"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-meta-line">
+              <span data-bind="brand.estYear">PERTH, WA</span>
+              <span class="meta-dot" aria-hidden="true">·</span>
+              <span data-bind="brand.seriesTag">KITCHENS · BATHROOMS · INTERIORS</span>
+            </div>
+
+            <h1 class="hero-headline" id="heroHeadline" data-bind="hero.headline">Essence Interiors</h1>
+
+            <p class="hero-lead" data-bind="hero.leadCopy">Kitchen and bathroom renovations for Perth homes, with considered layouts, custom joinery and finishes that work together from room to room.</p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-light" data-bind="contact.ctaLabel">Book a Design Consult</a>
+              <a href="#projects" class="btn btn-outline-light" data-bind="contact.secondaryCtaLabel">Explore Design Services</a>
+            </div>
+          </div>
+
+          <div class="hero-footer-strip">
+            <div class="hero-scope-note" data-bind="hero.noteTag">KITCHEN RENOVATIONS · BATHROOMS · HOME STYLING</div>
+            <div class="hero-region-note" data-bind="contact.cityLine">Perth, WA · 0411 348 761</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MINIMALIST TRUST CREDENTIALS BAR -->
+      <section class="proof-strip" aria-label="Services and local experience">
+        <div class="container">
+          <div class="proof-grid" id="statsGrid">
+            <article class="proof-item">
+              <div class="proof-value">Kitchen</div>
+              <div class="proof-label">Renovations</div>
+              <div class="proof-detail">Storage, preparation space and room to gather</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Bath</div>
+              <div class="proof-label">Renovations</div>
+              <div class="proof-detail">Layout, lighting and wet-area finishes</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Design</div>
+              <div class="proof-label">Interior Schemes</div>
+              <div class="proof-detail">A consistent palette of colours and materials</div>
+            </article>
+            <article class="proof-item">
+              <div class="proof-value">Perth</div>
+              <div class="proof-label">Local Consultations</div>
+              <div class="proof-detail">Start with your room, suburb and plans</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ASYMMETRIC EDITORIAL PORTFOLIO / CORE SERVICES -->
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.projectsEyebrow">SERVICES &amp; DESIGN DIRECTIONS</div>
+              <h2 class="section-title" data-bind="sections.projectsHeading">Make the rooms you use most work better.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.projectsNote">Explore three design directions for Perth homes. The images show possible finishes and layouts.</p>
+          </div>
+
+          <div id="projectsContainer">
+            <article class="project-feature">
+              <div class="project-media"><img src="./assets/project-kitchen-bath.jpg" alt="Design reference with a stone kitchen island and integrated cabinetry" /></div>
+              <div class="project-feature-copy">
+                <div class="project-tag">RENOVATION SERVICE · Perth, WA</div>
+                <h3 class="project-title">Kitchens designed for daily use</h3>
+                <div class="project-metrics">LAYOUT · CUSTOM JOINERY · STONE</div>
+                <p class="project-summary">Plan an improved cooking and entertaining layout with room for preparation, accessible storage and a durable work surface.</p>
+                <ul class="project-specs-mini"><li>Measure appliance openings and check door swings before finalising cabinet drawings.</li><li>Allow usable preparation space beside the sink and cooktop.</li><li>Review stone samples in the room's own daylight.</li></ul>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="perth-kitchen-design">View Service Details</button>
+              </div>
+            </article>
+            <div class="projects-grid">
+              <article class="project-card project-card-wide">
+                <div class="project-media"><img src="./assets/split-finished-living.jpg" alt="Warm timber and neutral finishes as a reference for an interior material palette" /></div>
+                <div class="project-tag">RENOVATION SERVICE · Perth, WA</div>
+                <h3 class="project-title">Bathroom layouts and finish selections</h3>
+                <div class="project-metrics">WET-AREA DETAILING · LIGHTING · STORAGE</div>
+                <p class="project-summary">Set out the shower, vanity and storage before selecting surfaces. Coordinating these early makes everyday use and cleaning easier.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="perth-bathroom-design">View Service Details</button>
+              </article>
+              <article class="project-card project-card-narrow">
+                <div class="project-media"><img src="./assets/hero-architecture.jpg" alt="Design reference showing full-height glazing and a warm interior colour palette" /></div>
+                <div class="project-tag">INTERIOR DESIGN SERVICE · Perth, WA</div>
+                <h3 class="project-title">Interior styling with a room-to-room palette</h3>
+                <div class="project-metrics">COLOUR · TEXTURE · FURNITURE</div>
+                <p class="project-summary">Bring adjoining rooms together through paint, timber, textiles and lighting while keeping the furniture and pieces you want to retain.</p>
+                <button type="button" class="btn btn-ghost btn-sm" data-project-id="perth-home-styling">View Service Details</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLEAN STEPPED PROCESS -->
+      <section class="process-section" id="process">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-eyebrow" data-bind="sections.processEyebrow">HOW WE WORK</div>
+              <h2 class="section-title" data-bind="sections.processHeading">From the first room brief to the finishing details.</h2>
+            </div>
+            <p class="section-head-note" data-bind="sections.processNote">Start with circulation, storage and light, then settle the finishes around those decisions.</p>
+          </div>
+
+          <div class="process-grid" id="processGrid">
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">01</span>
+                <span class="process-kicker">DESIGN BRIEF</span>
+              </div>
+              <h3 class="process-title">Discuss how the room needs to work</h3>
+              <p class="process-body">Share what you want to keep, what gets in the way and who uses the room.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">02</span>
+                <span class="process-kicker">LAYOUT</span>
+              </div>
+              <h3 class="process-title">Review the plan</h3>
+              <p class="process-body">Confirm the key dimensions and test circulation, storage and appliance placement.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">03</span>
+                <span class="process-kicker">SELECTIONS</span>
+              </div>
+              <h3 class="process-title">Choose finishes and fixtures</h3>
+              <p class="process-body">Review samples, fitting dimensions and maintenance needs together.</p>
+            </article>
+            <article class="process-step">
+              <div class="process-step-head">
+                <span class="process-num">04</span>
+                <span class="process-kicker">DETAILS</span>
+              </div>
+              <h3 class="process-title">Review junctions and finishes</h3>
+              <p class="process-body">Check how joinery, tiles and fittings meet and identify any final adjustments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HIGH-CONTRAST 2-COLUMN ESTIMATE BAND -->
+      <section class="closing-section" id="contact">
+        <div class="container closing-grid">
+          <div>
+            <div class="section-eyebrow section-eyebrow-light" data-bind="sections.contactEyebrow">PROJECT CONSULTATION</div>
+            <h2 class="section-title" data-bind="sections.contactHeading">Which room would you like to change?</h2>
+
+            <div class="endorsement-list" id="endorsementList">
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Confirm cabinet and appliance clearances before ordering joinery. In wet areas, review the membrane and floor falls before the tile layout is locked in.</p>
+                <footer class="endorsement-meta">Design standard · Essence Interiors</footer>
+              </blockquote>
+              <blockquote class="endorsement-card">
+                <p class="endorsement-quote">Before launch, this section will be updated with verified Google reviews for Essence Interiors.</p>
+                <footer class="endorsement-meta">Google Reviews · Client feedback</footer>
+              </blockquote>
+            </div>
+
+            <div class="closing-direct-call" data-phone-only>
+              <span class="closing-direct-label">PREFER TO CALL DIRECTLY?</span>
+              <a href="tel:0411348761" class="closing-direct-num" data-bind="contact.phone" data-bind-tel="contact.phone">0411 348 761</a>
+            </div>
+          </div>
+
+          <div class="consult-panel">
+            <h3 class="consult-panel-title" data-bind="form.title">Plan a Perth Kitchen or Bathroom Renovation</h3>
+            <p class="consult-panel-sub" data-bind="form.subtitle">Share your suburb, the rooms you want to change and how you use them now.</p>
+            <form id="consultForm" method="dialog">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="leadName">Full Name</label>
+                  <input id="leadName" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadContact">Phone or Email</label>
+                  <input id="leadContact" name="contact" type="text" placeholder="Best number or email" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadSuburb">Suburb / postcode</label>
+                  <input id="leadSuburb" name="suburb" type="text" placeholder="e.g. Subiaco WA 6008" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadScope">Project Scope</label>
+                  <select id="leadScope" name="scope">
+                    <option value="Kitchen renovation">Kitchen renovation</option>
+                    <option value="Bathroom renovation">Bathroom renovation</option>
+                    <option value="Kitchen and bathroom renovation">Kitchen and bathroom renovation</option>
+                    <option value="Interior design and home styling">Interior design and home styling</option>
+                  </select>
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="leadNotes">Project Details &amp; Timing</label>
+                  <textarea
+                    id="leadNotes"
+                    name="notes"
+                    rows="3"
+                    placeholder="What would you keep or change? Include room dimensions, plans and your preferred timing."
+                  ></textarea>
+                </div>
+              </div>
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-light" data-bind="contact.ctaLabel">Book a Design Consult</button>
+                <span class="form-note" data-bind="form.note">Preview form · Use the email link to get in touch</span>
+              </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span data-bind="brand.name">Essence Interiors</span> ·
+          <span data-bind="brand.licenseNumber">PERTH INTERIOR DESIGN</span> ·
+          &copy; <span id="copyrightYear">2026</span>
+        </div>
+        <div class="footer-links">
+          <span data-bind="contact.address">Perth, WA</span>
+          <a href="tel:0411348761" data-phone-only data-bind="contact.phone" data-bind-tel="contact.phone">0411 348 761</a>
+          <a href="mailto:simgil@iprimus.com.au" data-bind="contact.email" data-bind-href="mailto:simgil@iprimus.com.au">simgil@iprimus.com.au</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Technical Build Dossier Modal -->
+    <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="spec-modal-card">
+        <button type="button" class="spec-modal-close" id="modalClose" aria-label="Close service details">
+          &times;
+        </button>
+        <div class="project-tag" id="modalTag">SERVICE DETAILS</div>
+        <h3 class="project-title" id="modalTitle">Service details</h3>
+        <div class="project-metrics" id="modalMetrics"></div>
+        <p class="project-summary" id="modalSummary"></p>
+        <ul class="project-specs-mini" id="modalSpecs"></ul>
+        <a href="#contact" class="btn btn-primary" id="modalCta">Discuss Your Project</a>
+      </div>
+    </div>
+
+    <script src="./site-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
